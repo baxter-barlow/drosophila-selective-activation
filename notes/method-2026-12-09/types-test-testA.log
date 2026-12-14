@@ -1,0 +1,68 @@
+testA: 10 of 129 types done, 8 s
+testA: 20 of 129 types done, 13 s
+testA: 30 of 129 types done, 16 s
+testA: 40 of 129 types done, 18 s
+testA: 50 of 129 types done, 23 s
+testA: 60 of 129 types done, 26 s
+testA: 70 of 129 types done, 26 s
+testA: 80 of 129 types done, 30 s
+testA: 90 of 129 types done, 32 s
+testA: 100 of 129 types done, 40 s
+testA: 110 of 129 types done, 48 s
+testA: 120 of 129 types done, 58 s
+testA: 129 of 129 types done, 66 s
+testA: 129 output cell types (362 outputs); with one member 1, with two 100, with three or more 28
+unit types:
+   exact (162 against 161): a relaxed solution for 70; an address in whole numbers for 53 (0.411; the sums right for 53; proved fewest 53); the run exact for 53 (0.411 of the types, 1.000 of the addresses)
+      without an address (76): no relaxed solution 59 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 17, out of time 0
+      units in an address, quartiles [2, 4, 9]; neurons made to spike [9, 14, 28]; addresses with a sensory neuron among the made 4, all sensory 1
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 53 exact: no other neuron in 39, no other OUTPUT in 41
+      of the 53 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 40 (0.310 of the types, 0.755 of the addresses)
+      of the 53 addresses: spikes moved by 1 ms, exact in all 3 draws 40 (draws exact 125 of 159); a delay of its own for every connection, exact 43
+   room (178 against 145): a relaxed solution for 63; an address in whole numbers for 43 (0.333; the sums right for 43; proved fewest 43); the run exact for 43 (0.333 of the types, 1.000 of the addresses)
+      without an address (86): no relaxed solution 66 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 20, out of time 0
+      units in an address, quartiles [3, 5, 8]; neurons made to spike [10, 15, 30]; addresses with a sensory neuron among the made 3, all sensory 1
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 43 exact: no other neuron in 35, no other OUTPUT in 37
+      of the 43 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 43 (0.333 of the types, 1.000 of the addresses)
+      of the 43 addresses: spikes moved by 1 ms, exact in all 3 draws 43 (draws exact 129 of 129); a delay of its own for every connection, exact 43
+unit senses:
+   exact (162 against 161): a relaxed solution for 2; an address in whole numbers for 1 (0.008; the sums right for 1; proved fewest 1); the run exact for 1 (0.008 of the types, 1.000 of the addresses)
+      without an address (128): no relaxed solution 127 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 1, out of time 0
+      units in an address, quartiles [2, 2, 2]; neurons made to spike [49, 49, 49]; addresses with a sensory neuron among the made 1, all sensory 1
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 1 exact: no other neuron in 0, no other OUTPUT in 0
+      of the 1 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 1 (0.008 of the types, 1.000 of the addresses)
+      of the 1 addresses: spikes moved by 1 ms, exact in all 3 draws 1 (draws exact 3 of 3); a delay of its own for every connection, exact 1
+   room (178 against 145): a relaxed solution for 2; an address in whole numbers for 1 (0.008; the sums right for 1; proved fewest 1); the run exact for 1 (0.008 of the types, 1.000 of the addresses)
+      without an address (128): no relaxed solution 127 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 1, out of time 0
+      units in an address, quartiles [5, 5, 5]; neurons made to spike [109, 109, 109]; addresses with a sensory neuron among the made 1, all sensory 1
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 1 exact: no other neuron in 1, no other OUTPUT in 1
+      of the 1 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 1 (0.008 of the types, 1.000 of the addresses)
+      of the 1 addresses: spikes moved by 1 ms, exact in all 3 draws 1 (draws exact 3 of 3); a delay of its own for every connection, exact 1
+unit neurons:
+   exact (162 against 161): a relaxed solution for 85; an address in whole numbers for 78 (0.605; the sums right for 78; proved fewest 78); the run exact for 78 (0.605 of the types, 1.000 of the addresses)
+      without an address (51): no relaxed solution 44 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 7, out of time 0
+      units in an address, quartiles [4, 7, 16]; neurons made to spike [4, 7, 16]; addresses with a sensory neuron among the made 18, all sensory 2
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 78 exact: no other neuron in 53, no other OUTPUT in 59
+      of the 78 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 52 (0.403 of the types, 0.667 of the addresses)
+      of the 78 addresses: spikes moved by 1 ms, exact in all 3 draws 53 (draws exact 175 of 234); a delay of its own for every connection, exact 58
+   room (178 against 145): a relaxed solution for 76; an address in whole numbers for 71 (0.550; the sums right for 71; proved fewest 71); the run exact for 71 (0.550 of the types, 1.000 of the addresses)
+      without an address (58): no relaxed solution 53 (no address of this unit can exist), a relaxed solution and proved that none exists in whole units 5, out of time 0
+      units in an address, quartiles [5, 10, 19]; neurons made to spike [5, 10, 19]; addresses with a sensory neuron among the made 21, all sensory 1
+      where the address is found and the run is not exact (0): not every member spikes 0, another neuron spikes 0, a made neuron spikes twice 0
+      with the type sending too, of the 71 exact: no other neuron in 49, no other OUTPUT in 53
+      of the 71 addresses: HOLD (exact in the plain run, in all 3 moved draws and with unequal delays) 71 (0.550 of the types, 1.000 of the addresses)
+      of the 71 addresses: spikes moved by 1 ms, exact in all 3 draws 71 (draws exact 213 of 213); a delay of its own for every connection, exact 71
+controls, unit types at the level exact:
+   strongest first: every member reaches 162 for 94; alone by the whole-number sums 8; of those the run exact 8
+   private first: every member reaches 162 for 94; alone by the whole-number sums 10; of those the run exact 10
+   either rule, run exact: 11; the programme (unit types, exact): 53
+run exact at the level exact: types 53, neurons 78, senses 1; types and neurons both 53, types only 0, neurons only 25; types but not senses 52
+run exact at the level room: types 43, neurons 71, senses 1
+   target types with one member (1): run exact, unit types 1, unit neurons 1, unit senses 0
+   target types with two members (100): run exact, unit types 47, unit neurons 72, unit senses 1
+   target types with three or more (28): run exact, unit types 5, unit neurons 5, unit senses 0

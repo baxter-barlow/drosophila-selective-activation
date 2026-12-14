@@ -1,0 +1,7 @@
+F: 5 outputs of the ear closed by the two cells. Lead: how far ahead of every other neuron a pattern brings the output; above 1 it fires first
+   DNp19_L     designed pattern: lead 1.32 at rest, 0.99 with the two; in the simulated brain the first to fire in 10 of 10 at rest, 0 of 10 with the two | by lot, 100,000: 16 succeed (best lead 1.07); 100,000 over all the receptors the programme may use: 14 (best 1.09)
+   DNp55_R     designed pattern: lead 1.10 at rest, 0.87 with the two; in the simulated brain the first to fire in 10 of 10 at rest, 0 of 10 with the two | by lot, 100,000: 0 succeed (best lead 0.00); 100,000 over all the receptors the programme may use: 0 (best 0.00)
+   DNg106_R    designed pattern: lead 1.32 at rest, 0.95 with the two; in the simulated brain the first to fire in 10 of 10 at rest, 0 of 10 with the two | by lot, 100,000: 0 succeed (best lead 0.66); 100,000 over all the receptors the programme may use: 0 (best 0.58)
+   DNg106_R    designed pattern: lead 1.27 at rest, 0.92 with the two; in the simulated brain the first to fire in 10 of 10 at rest, 0 of 10 with the two | by lot, 100,000: 0 succeed (best lead 0.54); 100,000 over all the receptors the programme may use: 0 (best 0.62)
+   DNpe017_L   designed pattern: lead 1.13 at rest, 0.95 with the two; in the simulated brain the first to fire in 10 of 10 at rest, 0 of 10 with the two | by lot, 100,000: 0 succeed (best lead 0.68); 100,000 over all the receptors the programme may use: 0 (best 0.67)
+   not one success by lot: 4 of 5

@@ -1,0 +1,11 @@
+(1) the two outputs with a lead over 1 in L2's programme for which I found no stimulus
+   output 90142, 150 a second: L2's programme 1.00521; under its pattern, sensory neurons over T by their signed sum: 2, by the exciting part alone: 2; the programme with every sensory neuron held by its signed sum 0.98721; held by the exciting part of what it gets 0.97892
+   output 15291, gap of 23 steps: L2's programme 1.71237; under its pattern, sensory neurons over T by their signed sum: 0, by the exciting part alone: 0; the programme with every sensory neuron held by its signed sum 1.71237; held by the exciting part of what it gets 1.71237
+(2) train stimuli of j2_stimuli.json: every neuron that is not kicked, by the kernel alone
+   150 a second     output   5215: by the kernel alone the first neuron over threshold that is not kicked is [5215] at step 295; run_trial had the target first alone at step 295: agree True
+   150 a second     output 104931: by the kernel alone the first neuron over threshold that is not kicked is [104931] at step 6582; run_trial had the target first alone at step 6582: agree True
+   150 a second     output 116377: by the kernel alone the first neuron over threshold that is not kicked is [116377] at step 7368; run_trial had the target first alone at step 7368: agree True
+   150 a second     output 136242: by the kernel alone the first neuron over threshold that is not kicked is [136242] at step 7638; run_trial had the target first alone at step 7638: agree True
+   gap of 23 steps  output   7931: by the kernel alone the first neuron over threshold that is not kicked is [7931] at step 7201; run_trial had the target first alone at step 7201: agree True
+   gap of 23 steps  output   8666: by the kernel alone the first neuron over threshold that is not kicked is [8666] at step 7554; run_trial had the target first alone at step 7554: agree True
+seconds 0

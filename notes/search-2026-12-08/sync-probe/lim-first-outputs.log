@@ -1,0 +1,12 @@
+lim-first-outputs: 747 targets, 23 s
+   boxes (in peaks of one spike): one spike 1; 150 a second 4.897; gap of 23 steps 13.83; a spike at every step 317.5; no bound inf
+   one spike       : the programme lifts the target over every other neuron (lead over 1): 79 of 747; certified never first (the certificate's own value 1 or less): 668, under 1 by a billionth or more: 668; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.025 0.124 0.457]; without bound: 0
+   150 a second    : the programme lifts the target over every other neuron (lead over 1): 194 of 747; certified never first (the certificate's own value 1 or less): 553, under 1 by a billionth or more: 553; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.091 0.367 1.041]; without bound: 0
+   gap of 23 steps : the programme lifts the target over every other neuron (lead over 1): 273 of 747; certified never first (the certificate's own value 1 or less): 474, under 1 by a billionth or more: 474; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.17  0.586 1.41 ]; without bound: 0
+   a spike at every step: the programme lifts the target over every other neuron (lead over 1): 366 of 747; certified never first (the certificate's own value 1 or less): 381, under 1 by a billionth or more: 370; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.264 1.    2.547]; without bound: 0
+   no bound        : the programme lifts the target over every other neuron (lead over 1): 370 of 747; certified never first (the certificate's own value 1 or less): 377, under 1 by a billionth or more: 364; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.25  0.946 2.286]; without bound: 31

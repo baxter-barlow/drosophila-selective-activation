@@ -1,0 +1,13 @@
+Thu Dec 10 07:08:42 AM EST 2026
+a train with a gap of 66 steps: peak P = 4.8968, trough Q = 4.6421 peaks of one spike; the sending counted for a drive of 1.2 thresholds: 1.466; outputs the senses can command at 150 a second: 194
+a set found and checked with the exact figures: 136 of 194 (found and not passing the check: 0; no set, by the status of the search: [2]); 12 s
+   sensory neurons in a set, quartiles [3.0, 4.0, 7.0]; sets with an inhibiting sensory neuron 19; largest load on another neuron, quartiles [0.848, 0.932, 0.969] thresholds, the largest 0.9778; least reading of the output, quartiles [1.034, 1.034, 1.063]
+   lead 1.0 to 1.1: 0 of 12
+   lead 1.1 to 1.22: 4 of 25
+   lead 1.22 to 1.5: 22 of 34
+   lead 1.5 to 2.0: 29 of 32
+   lead 2.0 to more: 81 of 91
+Q1  136 outputs with a set that passes the proof; predicted at least 90: held
+Thu Dec 10 07:08:56 AM EST 2026
+
+[exited with code 0]

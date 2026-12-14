@@ -1,0 +1,15 @@
+first-outputs  one spike             : programme says no 668; certificate stored 668; proved in exact arithmetic 668; not proved 0 []; least room left, as a share of the threshold: 0.00292
+first-outputs  150 a second          : programme says no 553; certificate stored 553; proved in exact arithmetic 553; not proved 0 []; least room left, as a share of the threshold: 0.00284
+first-outputs  gap of 23 steps       : programme says no 474; certificate stored 474; proved in exact arithmetic 474; not proved 0 []; least room left, as a share of the threshold: 0.00194
+first-outputs  a spike at every step : programme says no 381; certificate stored 381; proved in exact arithmetic 381; not proved 0 []; least room left, as a share of the threshold: 0
+first-outputs  no bound              : programme says no 377; certificate stored 377; proved in exact arithmetic 377; not proved 0 []; least room left, as a share of the threshold: 0
+first-all      one spike             : programme says no 5324; certificate stored 5324; proved in exact arithmetic 5324; not proved 0 []; least room left, as a share of the threshold: 7.31e-05
+first-all      150 a second          : programme says no 4563; certificate stored 4563; proved in exact arithmetic 4563; not proved 0 []; least room left, as a share of the threshold: 0.000137
+first-all      gap of 23 steps       : programme says no 4108; certificate stored 4108; proved in exact arithmetic 4108; not proved 0 []; least room left, as a share of the threshold: 0.00194
+first-all      a spike at every step : programme says no 3354; certificate stored 3353; proved in exact arithmetic 3352; not proved 1 [137001]; least room left, as a share of the threshold: 0
+first-all      no bound              : programme says no 3314; certificate stored 3312; proved in exact arithmetic 3312; not proved 0 []; least room left, as a share of the threshold: 0
+output         one spike             : programme says no 463; certificate stored 463; proved in exact arithmetic 463; not proved 0 []; least room left, as a share of the threshold: 0.00388
+output         150 a second          : programme says no 151; certificate stored 151; proved in exact arithmetic 151; not proved 0 []; least room left, as a share of the threshold: 0.000207
+output         gap of 23 steps       : programme says no 44; certificate stored 44; proved in exact arithmetic 44; not proved 0 []; least room left, as a share of the threshold: 0.0169
+output         a spike at every step : programme says no 3; certificate stored 3; proved in exact arithmetic 3; not proved 0 []; least room left, as a share of the threshold: 1
+output         no bound              : programme says no 3; certificate stored 3; proved in exact arithmetic 3; not proved 0 []; least room left, as a share of the threshold: 1

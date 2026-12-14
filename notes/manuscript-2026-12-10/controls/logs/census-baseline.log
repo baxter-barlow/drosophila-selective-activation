@@ -1,0 +1,1 @@
+baseline: 747 targets, 6 s; can fire first {'one spike': 79, '150 a second': 194, 'gap of 23 steps': 273, 'no bound': 370} (published {'one spike': 79, '150 a second': 194, 'gap of 23 steps': 273, 'no bound': 370}); leads within 1e-7 of one: 13; largest difference from the stored leads 0.00e+00

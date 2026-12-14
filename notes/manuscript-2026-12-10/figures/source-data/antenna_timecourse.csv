@@ -1,0 +1,22 @@
+arm,lag_ms,outputs,geometric_mean_factor
+intact,0,15,1.3778
+intact,10,15,1.9257
+intact,20,15,2.6501
+intact,30,15,2.7614
+intact,50,15,1.588
+intact,80,15,1.1415
+intact,150,15,1.0154
+the two cells silenced,0,15,1.1769
+the two cells silenced,10,15,1.7053
+the two cells silenced,20,15,2.1109
+the two cells silenced,30,15,2.1991
+the two cells silenced,50,15,1.479
+the two cells silenced,80,15,1.063
+the two cells silenced,150,15,1.0051
+the two strongest other inhibitors silenced,0,14,1.3349
+the two strongest other inhibitors silenced,10,14,1.8011
+the two strongest other inhibitors silenced,20,14,2.521
+the two strongest other inhibitors silenced,30,14,2.7222
+the two strongest other inhibitors silenced,50,14,1.5798
+the two strongest other inhibitors silenced,80,14,1.0912
+the two strongest other inhibitors silenced,150,14,1.0165

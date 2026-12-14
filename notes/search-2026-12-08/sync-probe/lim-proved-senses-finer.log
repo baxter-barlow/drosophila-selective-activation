@@ -1,0 +1,4 @@
+levels (gap in steps: peak, trough): [(66, 4.897, 4.642), (76, 4.277, 3.986), (88, 3.722, 3.39), (102, 3.244, 2.865), (120, 2.8, 2.363), (140, 2.445, 1.951)]; outputs with no set at one rate: 58
+with a choice of rates: a set found and checked for 18 more outputs; in all 154 of 194; 38 s
+   output 12151: spikes of the output 5; other neurons that spike 1; driven sensory neurons with spikes other than their kicks 0: NOT as told
+the sets with a choice of rates, nothing silenced: as told for 17 of 18; spikes of the output, quartiles [4.0, 5.0, 5.0]

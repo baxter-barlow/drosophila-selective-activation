@@ -1,0 +1,39 @@
+held-out neurons with a feasible relaxation and no volley from the restricted search: 34; started 06:04:27
+   1 of 34: neuron 4353, 44 partners offered, status 2 in 0.0 s; no volley; 0 s
+   2 of 34: neuron 4332, 61 partners offered, status 2 in 0.0 s; no volley; 0 s
+   3 of 34: neuron 14576, 50 partners offered, status 0 in 0.0 s; a volley of 17 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   4 of 34: neuron 18370, 82 partners offered, status 0 in 0.0 s; a volley of 18 partners; output removed: target 1 spike(s), others 0; intact: others 1, partners firing twice 0; 0 s
+   5 of 34: neuron 11371, 91 partners offered, status 0 in 0.0 s; a volley of 33 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   6 of 34: neuron 23080, 65 partners offered, status 2 in 0.1 s; no volley; 0 s
+   7 of 34: neuron 28832, 97 partners offered, status 0 in 0.0 s; a volley of 50 partners; output removed: target 1 spike(s), others 0; intact: others 121, partners firing twice 2; 0 s
+   8 of 34: neuron 36719, 41 partners offered, status 2 in 0.0 s; no volley; 0 s
+   9 of 34: neuron 36047, 62 partners offered, status 0 in 0.0 s; a volley of 31 partners; output removed: target 1 spike(s), others 0; intact: others 1, partners firing twice 0; 0 s
+   10 of 34: neuron 21807, 165 partners offered, status 0 in 0.2 s; a volley of 14 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   11 of 34: neuron 48944, 161 partners offered, status 0 in 0.0 s; a volley of 28 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   12 of 34: neuron 47987, 203 partners offered, status 0 in 0.1 s; a volley of 10 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   13 of 34: neuron 58989, 81 partners offered, status 0 in 0.0 s; a volley of 19 partners; output removed: target 1 spike(s), others 0; intact: others 1, partners firing twice 0; 0 s
+   14 of 34: neuron 61794, 41 partners offered, status 2 in 0.0 s; no volley; 0 s
+   15 of 34: neuron 65458, 26 partners offered, status 2 in 0.0 s; no volley; 0 s
+   16 of 34: neuron 68263, 56 partners offered, status 2 in 0.0 s; no volley; 0 s
+   17 of 34: neuron 60815, 198 partners offered, status 0 in 0.1 s; a volley of 17 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   18 of 34: neuron 57701, 93 partners offered, status 2 in 0.2 s; no volley; 0 s
+   19 of 34: neuron 76895, 82 partners offered, status 0 in 0.0 s; a volley of 15 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 0 s
+   20 of 34: neuron 85640, 46 partners offered, status 2 in 0.0 s; no volley; 0 s
+   21 of 34: neuron 94214, 50 partners offered, status 2 in 0.0 s; no volley; 0 s
+   22 of 34: neuron 84315, 161 partners offered, status 0 in 0.0 s; a volley of 35 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   23 of 34: neuron 104330, 126 partners offered, status 0 in 0.0 s; a volley of 31 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   24 of 34: neuron 104990, 70 partners offered, status 0 in 0.0 s; a volley of 23 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   25 of 34: neuron 110854, 111 partners offered, status 0 in 0.0 s; a volley of 38 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   26 of 34: neuron 118934, 170 partners offered, status 0 in 0.1 s; a volley of 44 partners; output removed: target 1 spike(s), others 0; intact: others 1, partners firing twice 0; 1 s
+   27 of 34: neuron 132598, 61 partners offered, status 0 in 0.0 s; a volley of 14 partners; output removed: target 1 spike(s), others 0; intact: others 3, partners firing twice 0; 1 s
+   28 of 34: neuron 133491, 33 partners offered, status 2 in 0.0 s; no volley; 1 s
+   29 of 34: neuron 71838, 108 partners offered, status 0 in 0.3 s; a volley of 35 partners; output removed: target 1 spike(s), others 0; intact: others 243, partners firing twice 1; 1 s
+   30 of 34: neuron 137537, 74 partners offered, status 2 in 0.0 s; no volley; 1 s
+   31 of 34: neuron 125208, 139 partners offered, status 0 in 0.1 s; a volley of 27 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   32 of 34: neuron 135047, 64 partners offered, status 0 in 0.0 s; a volley of 16 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   33 of 34: neuron 138170, 50 partners offered, status 0 in 0.0 s; a volley of 31 partners; output removed: target 1 spike(s), others 0; intact: others 0, partners firing twice 0; 1 s
+   34 of 34: neuron 29783, 152 partners offered, status 0 in 0.7 s; a volley of 37 partners; output removed: target 1 spike(s), others 0; intact: others 6, partners firing twice 0; 1 s
+D1  neurons that gain an isolating volley: 22 of 34 (a volley returned for 22, proved fewest for 22)
+D2  proved to have none (program infeasible): 12
+D3  still undecided at 900 s: 0
+D4  of the new volleys, addresses with all synapses intact: 14 of 22; no other output neuron fires in 15; partners in a new volley, quartiles [17.0, 27.5, 34.5], most 50

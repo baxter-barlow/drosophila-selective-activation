@@ -1,0 +1,26 @@
+stimulus,kind,named_types_factor,median_output_factor,neurons_lit
+BM_Ant,antennal bristles,2.7546,1.9383,274
+BM_InOm,other head bristles,1.0107,1.0,49
+BM_MaPa,other head bristles,1.2976,1.0,85
+BM_Taste,other head bristles,1.5696,1.0,212
+BM_Vib,other head bristles,2.1134,1.0522,366
+BM_vOcci_vPoOr,other head bristles,1.3879,1.0,131
+ENS3,other sensory class,1.0,1.0,75
+LB1e,other sensory class,1.0,1.0,39
+LB3a,other sensory class,1.0,1.0,74
+LB3b,other sensory class,1.0,1.0,141
+LB3c,other sensory class,1.0085,1.0,315
+LB3d,other sensory class,1.0,1.0,242
+LgAG1,other sensory class,1.0085,1.0,70
+SA_DLV,other sensory class,1.3967,1.0,33
+SA_DMT_ADMN_11,other sensory class,1.1309,1.165,23
+SA_DMT_DMetaN_12,other sensory class,1.0,1.0,42
+TPMN1,other sensory class,1.0,1.0,206
+aPhM1,other sensory class,1.0,1.0,93
+claw_tpGRN,other sensory class,1.0,1.0,110
+other0,random set,0.6203,0.3263,8679
+other1,random set,0.5895,0.4429,8658
+other2,random set,0.7209,0.3433,8660
+other3,random set,0.587,0.3433,8678
+other4,random set,0.6071,0.253,8673
+other5,random set,0.5808,0.4209,8638

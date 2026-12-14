@@ -1,0 +1,15 @@
+F: of the family's 19 cells the two with most touch synapses: [('CB1231b_L', '720575940627454730', 161, 95.0), ('CB1231b_R', '720575940638149865', 126, 81.7)]; the next [('CB1231b_L', 90), ('CB1231b_L', 46)]
+   the referee silenced ['CB1231b_L', 'CB1231b_R']; by their rule, computed here: [('CB1231b_L', '720575940627454730'), ('CB1231b_R', '720575940638149865')]; the same two cells: True; the two get 0.44 of the family's touch synapses
+      720575940627454730: of 2306 inhibiting synapses 1529 on the 597 neurons that the organ feeds, 45 on the organ's axons
+      720575940638149865: of 2166 inhibiting synapses 1535 on the 597 neurons that the organ feeds, 55 on the organ's axons
+      the other 17: of 33660, 17802 and 9810
+M: of the family's 18 cells the two with most touch synapses: [('SAD111_L', '524138', 267, 55.8), ('SAD112_c_L', '11646', 130, 25.5)]; the next [('SAD111_R', 126), ('SAD112_b_L', 76)]
+   the referee silenced ['SAD111_L', 'SAD112_c_L']; by their rule, computed here: [('SAD111_L', '524138'), ('SAD112_c_L', '11646')]; the same two cells: True; the two get 0.36 of the family's touch synapses
+      524138: of 3860 inhibiting synapses 2808 on the 557 neurons that the organ feeds, 57 on the organ's axons
+      11646: of 4701 inhibiting synapses 3300 on the 557 neurons that the organ feeds, 441 on the organ's axons
+      the other 16: of 45296, 21519 and 9333
+B: of the family's 24 cells the two with most touch synapses: [('CB1231_L', '720575941408815407', 53, 38.2), ('CB1231_L', '720575941564900242', 34, 7.3)]; the next [('CB1231_L', 15), ('CB1231_R', 8)]
+   the referee silenced ['CB1231_L', 'CB1231_L']; by their rule, computed here: [('CB1231_L', '720575941408815407'), ('CB1231_L', '720575941564900242')]; the same two cells: True; the two get 0.65 of the family's touch synapses
+      720575941408815407: of 1797 inhibiting synapses 1387 on the 735 neurons that the organ feeds, 66 on the organ's axons
+      720575941564900242: of 2404 inhibiting synapses 1819 on the 735 neurons that the organ feeds, 171 on the organ's axons
+      the other 22: of 21912, 13197 and 5834

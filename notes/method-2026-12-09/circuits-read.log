@@ -1,0 +1,50 @@
+COUNTED (grades A and B, names by the rule as written): 7 pairs, in scope 5; out of scope: LC16 -> MDN (the driver has no exciting synapse onto a member of the target); LC11 -> DNp09 (the driver has no exciting synapse onto a member of the target)
+   CP1  with trains on the driver the target fires (every member, most draws): 3 of 5
+   CP2  one volley of the driver reaches threshold on every member (the sums): 3 of 5; trains can reach it by the sums (34 synapses or more): 4 of 5; in the run the volley fires the target: 3 of 5
+   CP3  where the target fires with trains, another output type fires whole too: 3 of 3; alone by the sums of one volley: 0 of 5; in the volley's run the target fires and no other type fires whole: 0 of 5
+   CP4  targets with an address in whole cell types: 5 of 5; the driver is in the fewest address: 1 of 5; the ten strongest other partners are: 11 of 50; an address that contains the driver exists: 2 of 5 (for the strongest other partners: 22 of 50)
+        other output types firing whole with trains, per pair: [6, 17, 22, 32, 35]; by one volley (run): [0, 1, 6, 8, 15]
+WIDER (two more pairs if a subtype suffix with an underscore is accepted): 2 pairs, in scope 2
+   CP1  with trains on the driver the target fires (every member, most draws): 2 of 2
+   CP2  one volley of the driver reaches threshold on every member (the sums): 1 of 2; trains can reach it by the sums (34 synapses or more): 2 of 2; in the run the volley fires the target: 1 of 2
+   CP3  where the target fires with trains, another output type fires whole too: 2 of 2; alone by the sums of one volley: 0 of 2; in the volley's run the target fires and no other type fires whole: 0 of 2
+   CP4  targets with an address in whole cell types: 2 of 2; the driver is in the fewest address: 1 of 2; the ten strongest other partners are: 8 of 20; an address that contains the driver exists: 1 of 2 (for the strongest other partners: 13 of 20)
+        other output types firing whole with trains, per pair: [27, 27]; by one volley (run): [1, 2]
+BESIDE (grades N, C or not gradable): 17 pairs, in scope 16; out of scope: LHPV2g1 -> DNp06 (the driver has no exciting synapse onto a member of the target)
+   CP1  with trains on the driver the target fires (every member, most draws): 9 of 16
+   CP2  one volley of the driver reaches threshold on every member (the sums): 8 of 16; trains can reach it by the sums (34 synapses or more): 13 of 16; in the run the volley fires the target: 6 of 16
+   CP3  where the target fires with trains, another output type fires whole too: 9 of 9; alone by the sums of one volley: 0 of 16; in the volley's run the target fires and no other type fires whole: 0 of 16
+   CP4  targets with an address in whole cell types: 8 of 16; the driver is in the fewest address: 0 of 8; the ten strongest other partners are: 10 of 80; an address that contains the driver exists: 1 of 16 (for the strongest other partners: 37 of 160)
+        other output types firing whole with trains, per pair: [0, 1, 1, 12, 15, 17, 17, 17, 18, 21, 26, 26, 32, 37, 38, 52]; by one volley (run): [0, 0, 0, 0, 2, 5, 5, 5, 6, 6, 6, 7, 13, 14, 15, 16]
+NEGATIVE OR INHIBITORY IN THE FLY: 5 pairs, in scope 1; out of scope: LC10a+LC10b+LC10c-1+LC10c-2+LC10d+LC10e+LC10f -> DNp09 (the driver has no exciting synapse onto a member of the target); oviIN -> oviDNb (the driver has no exciting synapse onto a member of the target); VES041 -> DNa15 (the driver has no exciting synapse onto a member of the target); VES041 -> DNb01 (the driver has no exciting synapse onto a member of the target)
+   CP1  with trains on the driver the target fires (every member, most draws): 0 of 1
+   CP2  one volley of the driver reaches threshold on every member (the sums): 0 of 1; trains can reach it by the sums (34 synapses or more): 0 of 1; in the run the volley fires the target: 0 of 1
+   CP3  where the target fires with trains, another output type fires whole too: 0 of 0; alone by the sums of one volley: 0 of 1; in the volley's run the target fires and no other type fires whole: 0 of 1
+   CP4  targets with an address in whole cell types: 0 of 1; the driver is in the fewest address: 0 of 0; the ten strongest other partners are: 0 of 0; an address that contains the driver exists: 0 of 1 (for the strongest other partners: 0 of 10)
+        other output types firing whole with trains, per pair: [22]; by one volley (run): [1]
+
+CP5 (as written)  drivers with two or more listed targets in scope: 4 (LC4: 5, LPLC2: 2, LPLC1: 2, PFL3: 2); of their 11 pairs the target fires whole with trains on the driver in 7
+      LC4: listed ['DNp01', 'DNp02', 'DNp11', 'DNp04', 'DNp03']; fire whole with trains ['DNp01', 'DNp02', 'DNp11', 'DNp04']; other output types that fire whole: 14
+      LPLC2: listed ['DNp01', 'DNp06']; fire whole with trains ['DNp01', 'DNp06']; other output types that fire whole: 31
+      LPLC1: listed ['DNp03', 'DNp06']; fire whole with trains ['DNp06']; other output types that fire whole: 37
+      PFL3: listed ['DNa02', 'DNa03']; fire whole with trains []; other output types that fire whole: 26
+CP5 (with the wider set)  drivers with two or more listed targets in scope: 5 (LC4: 5, LPLC2: 2, CL062_a+CL062_b: 2, LPLC1: 2, PFL3: 2); of their 13 pairs the target fires whole with trains on the driver in 9
+      LC4: listed ['DNp01', 'DNp02', 'DNp11', 'DNp04', 'DNp03']; fire whole with trains ['DNp01', 'DNp02', 'DNp11', 'DNp04']; other output types that fire whole: 14
+      LPLC2: listed ['DNp01', 'DNp06']; fire whole with trains ['DNp01', 'DNp06']; other output types that fire whole: 31
+      CL062_a+CL062_b: listed ['DNpe050', 'DNp60']; fire whole with trains ['DNpe050', 'DNp60']; other output types that fire whole: 26
+      LPLC1: listed ['DNp03', 'DNp06']; fire whole with trains ['DNp06']; other output types that fire whole: 37
+      PFL3: listed ['DNa02', 'DNa03']; fire whole with trains []; other output types that fire whole: 26
+
+CP6  reported to recruit: 6; with trains on the type another output type has a member firing in 4; other types with a member firing, per type: [12, 5, 12, 0, 0, 2] (median 3.5)
+     reported not to need others: 4; other types with a member firing: [0, 0, 0, 4] (median 0)
+     by one volley: recruiters [0, 0, 0, 0, 0, 0], the others [0, 0, 0, 0]
+      B1 DNp09 (2 members; recruits (measured, strongest)): trains, other types firing whole 2, with a member firing 12; volley 0, 0
+      B3 MDN (4 members; recruits (measured, weakest)): trains, other types firing whole 3, with a member firing 5; volley 0, 0
+      B4a DNp42 (2 members; recruits (inferred needed)): trains, other types firing whole 7, with a member firing 12; volley 0, 0
+      B4b DNa01 (2 members; recruits (inferred needed)): trains, other types firing whole 0, with a member firing 0; volley 0, 0
+      B4c DNb02 (4 members; recruits (inferred needed)): trains, other types firing whole 0, with a member firing 0; volley 0, 0
+      B4d DNa02 (2 members; recruits (inferred needed)): trains, other types firing whole 0, with a member firing 2; volley 0, 0
+      B5a oviDNb (2 members; not needed (inferred)): trains, other types firing whole 0, with a member firing 0; volley 0, 0
+      B5b DNg11 (6 members; not needed (inferred)): trains, other types firing whole 0, with a member firing 0; volley 0, 0
+      B5c DNg14 (2 members; not needed (inferred)): trains, other types firing whole 0, with a member firing 0; volley 0, 0
+      B6 DNp01 (2 members; not needed (cited)): trains, other types firing whole 2, with a member firing 4; volley 0, 0

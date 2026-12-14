@@ -1,0 +1,19 @@
+null degree: 100 draws, 211237 connections in the block, started 05:50:32
+   1 of 100 draws, 9 s; can fire first, mean so far [111.0, 284.0, 344.0, 371.0] (least [111, 284, 344, 371], most [111, 284, 344, 371]); duplicates met 7036, left 0
+   2 of 100 draws, 9 s; can fire first, mean so far [112.0, 280.0, 340.0, 369.0] (least [111, 276, 336, 367], most [113, 284, 344, 371]); duplicates met 7078, left 0
+   3 of 100 draws, 9 s; can fire first, mean so far [112.0, 279.0, 342.3, 368.3] (least [111, 276, 336, 367], most [113, 284, 347, 371]); duplicates met 7258, left 0
+   4 of 100 draws, 9 s; can fire first, mean so far [112.0, 279.0, 341.8, 367.5] (least [111, 276, 336, 365], most [113, 284, 347, 371]); duplicates met 7040, left 0
+   10 of 100 draws, 23 s; can fire first, mean so far [111.7, 280.1, 340.6, 368.6] (least [110, 276, 336, 365], most [113, 284, 347, 375]); duplicates met 7289, left 0
+   20 of 100 draws, 37 s; can fire first, mean so far [111.7, 279.8, 341.4, 369.8] (least [110, 276, 333, 360], most [113, 285, 348, 380]); duplicates met 7220, left 0
+   30 of 100 draws, 57 s; can fire first, mean so far [111.8, 280.2, 340.6, 369.9] (least [110, 276, 329, 360], most [113, 285, 348, 380]); duplicates met 7145, left 0
+   40 of 100 draws, 73 s; can fire first, mean so far [111.8, 280.6, 340.4, 369.5] (least [110, 276, 329, 360], most [113, 285, 350, 380]); duplicates met 7328, left 0
+   50 of 100 draws, 94 s; can fire first, mean so far [111.8, 280.6, 340.1, 369.5] (least [110, 276, 329, 360], most [113, 288, 350, 380]); duplicates met 7085, left 0
+   60 of 100 draws, 110 s; can fire first, mean so far [111.8, 280.4, 339.9, 369.3] (least [110, 272, 329, 360], most [113, 288, 350, 380]); duplicates met 7174, left 0
+   70 of 100 draws, 131 s; can fire first, mean so far [111.8, 280.4, 339.8, 369.1] (least [110, 272, 329, 360], most [113, 288, 350, 380]); duplicates met 6972, left 0
+   80 of 100 draws, 151 s; can fire first, mean so far [111.8, 280.4, 340.0, 369.3] (least [110, 272, 329, 360], most [113, 288, 350, 380]); duplicates met 7120, left 0
+   90 of 100 draws, 172 s; can fire first, mean so far [111.8, 280.4, 340.1, 369.1] (least [110, 272, 329, 357], most [113, 288, 350, 380]); duplicates met 7113, left 0
+   100 of 100 draws, 193 s; can fire first, mean so far [111.8, 280.4, 340.0, 369.1] (least [110, 272, 329, 357], most [113, 288, 350, 380]); duplicates met 7226, left 0
+null degree, 100 draws: can fire first, by class ('one spike', '150 a second', 'gap of 23 steps', 'no bound')
+   mean [111.8, 280.4, 340.0, 369.1], s.d. [0.9, 3.0, 4.5, 4.6], least [110, 272, 329, 357], most [113, 288, 350, 380]; published [79, 194, 273, 370]
+   dominated (747 less the last class): mean 377.9, least 367, most 390; published 377
+   draws with a lead within 1e-7 of one: 16; duplicates left and merged, most in a draw: 0

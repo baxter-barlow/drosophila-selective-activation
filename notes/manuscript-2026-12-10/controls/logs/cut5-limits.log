@@ -1,0 +1,22 @@
+stage limits, started 2026-12-11 05:46:08
+wiring cut: 2700513 of 15091983 connections kept (0.179), 0.627 of the synapses
+wiring cut: 2700513 of 15091983 connections kept (0.179), 0.627 of the synapses
+lim-first-outputs: 394 targets, 1 s
+   boxes (in peaks of one spike): one spike 1; 150 a second 4.897; gap of 23 steps 13.83; a spike at every step 317.5; no bound inf
+   one spike       : the programme lifts the target over every other neuron (lead over 1): 56 of 394; certified never first (the certificate's own value 1 or less): 338, under 1 by a billionth or more: 338; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.082 0.244 0.63 ]; without bound: 0
+   150 a second    : the programme lifts the target over every other neuron (lead over 1): 133 of 394; certified never first (the certificate's own value 1 or less): 261, under 1 by a billionth or more: 261; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.256 0.585 1.334]; without bound: 0
+   gap of 23 steps : the programme lifts the target over every other neuron (lead over 1): 164 of 394; certified never first (the certificate's own value 1 or less): 230, under 1 by a billionth or more: 229; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.326 0.776 1.778]; without bound: 0
+   a spike at every step: the programme lifts the target over every other neuron (lead over 1): 174 of 394; certified never first (the certificate's own value 1 or less): 220, under 1 by a billionth or more: 218; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.326 0.851 2.051]; without bound: 0
+   no bound        : the programme lifts the target over every other neuron (lead over 1): 174 of 394; certified never first (the certificate's own value 1 or less): 220, under 1 by a billionth or more: 218; programme says no and the certificate does not close: 0; not solved: 0
+      lead, quartiles of the finite ones: [0.294 0.696 1.586]; without bound: 43
+A1  output neurons with an excitatory sensory synapse: 394
+    one spike       : enough synapses 80; can fire first 56 (published 79); share of those with enough 0.700
+    150 a second    : enough synapses 214; can fire first 133 (published 194); share of those with enough 0.621
+    gap of 23 steps : enough synapses 306; can fire first 164 (published 273); share of those with enough 0.536
+    no bound        : enough synapses 394; can fire first 174 (published 370); share of those with enough 0.442
+A2  dominated: 220
+stage limits done 05:46:12

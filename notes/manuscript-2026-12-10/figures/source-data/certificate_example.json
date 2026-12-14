@@ -1,0 +1,23 @@
+{
+ "dominated": {
+  "neuron": 111524,
+  "cell_type": "CB0762",
+  "side": "left",
+  "excitatory_sensory_synapses": 396.0
+ },
+ "others": [
+  {
+   "neuron": 108699,
+   "cell_type": "DNge036",
+   "side": "left",
+   "weight": 0.23105597018633545
+  },
+  {
+   "neuron": 135570,
+   "cell_type": "CB0869",
+   "side": "right",
+   "weight": 0.5341614472049688
+  }
+ ],
+ "total_weight": 0.7652174173913042
+}

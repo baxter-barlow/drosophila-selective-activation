@@ -1,0 +1,85 @@
+pair 1 of 31 done, 4 s
+pair 2 of 31 done, 5 s
+pair 3 of 31 done, 5 s
+pair 4 of 31 done, 7 s
+pair 5 of 31 done, 7 s
+pair 6 of 31 done, 8 s
+pair 7 of 31 done, 10 s
+pair 8 of 31 done, 10 s
+pair 9 of 31 done, 11 s
+pair 10 of 31 done, 12 s
+pair 11 of 31 done, 14 s
+pair 12 of 31 done, 15 s
+pair 13 of 31 done, 17 s
+pair 14 of 31 done, 19 s
+pair 15 of 31 done, 21 s
+pair 16 of 31 done, 22 s
+pair 17 of 31 done, 23 s
+pair 18 of 31 done, 25 s
+pair 19 of 31 done, 25 s
+pair 20 of 31 done, 26 s
+pair 21 of 31 done, 26 s
+pair 22 of 31 done, 26 s
+pair 23 of 31 done, 27 s
+pair 24 of 31 done, 29 s
+pair 25 of 31 done, 30 s
+pair 26 of 31 done, 31 s
+pair 27 of 31 done, 31 s
+pair 28 of 31 done, 31 s
+pair 29 of 31 done, 32 s
+pair 30 of 31 done, 32 s
+pair 31 of 31 done, 32 s
+descending type 1 of 10 done, 32 s
+descending type 2 of 10 done, 32 s
+descending type 3 of 10 done, 33 s
+descending type 4 of 10 done, 33 s
+descending type 5 of 10 done, 33 s
+descending type 6 of 10 done, 33 s
+descending type 7 of 10 done, 33 s
+descending type 8 of 10 done, 33 s
+descending type 9 of 10 done, 34 s
+descending type 10 of 10 done, 34 s
+
+row | driver -> target | grade | driver neurons | synapses on each member | one volley reaches, trains reach | alone by the sums | rank among partner types | address of the target: exists, driver in the fewest, one with the driver exists | beside (ten strongest other partners): in the fewest, one with | RUN volley: target fires, other output types firing whole | RUN trains: target fires, other output types firing whole
+1 | LC4 -> DNp01 | A; direct | 104 | [374, 431] | 1, 1 | 0 | 2 of 107 | 1, 0, 0 | 3, 7 of 10 | 1, 6 | 1, 17
+2 | LPLC2 -> DNp01 | A; direct | 210 | [458, 622] | 1, 1 | 0 | 1 of 107 | 1, 0, 0 | 3, 7 of 10 | 1, 15 | 1, 32
+9 | LC16 -> MDN | A and B per abstract; indirect | out of scope: the driver has no exciting synapse onto a member of the target
+10 | LC9 -> DNp09 | A; direct | 179 | [866, 385] | 1, 1 | 0 | 1 of 297 | 1, 0, 0 | 1, 1 of 10 | 1, 8 | 1, 35
+11 | LC11 -> DNp09 | A, only with a sparse strong driver; indirect | out of scope: the driver has no exciting synapse onto a member of the target
+16 | JO-A1+JO-A2+JO-A3+JO-A4+JO-A5+JO-B1_a+JO-B1_b+JO-B1_c+JO-B2+JO-B3+JO-B4_a+JO-B4_b -> DNp01 | A; direct, electrical in the fly | 358 | [36, 146] | 0, 1 | 0 | 6 of 107 | 1, 1, 1 | 3, 6 of 10 | 0, 0 | 0, 6
+42 | pC1a+pC1b+pC1c+pC1d+pC1e -> DNp09 | A; mostly indirect; male brains | 10 | [2, 1] | 0, 0 | 0 | 153 of 297 | 1, 0, 1 | 1, 1 of 10 | 0, 1 | 0, 22
+45 | CL062_a+CL062_b -> DNpe050 | A and B; direct | 17 | [376, 452] | 1, 1 | 0 | 1 of 160 | 1, 1, 1 | 1, 5 of 10 | 1, 1 | 1, 27
+46 | CL062_a+CL062_b -> DNp60 | A and B; direct | 17 | [41, 96] | 0, 1 | 0 | 2 of 88 | 1, 0, 0 | 7, 8 of 10 | 0, 2 | 1, 27
+3 | LC4 -> DNp02 | N + C; direct | 104 | [525, 476] | 1, 1 | 0 | 1 of 93 | 1, 0, 0 | 2, 8 of 10 | 1, 6 | 1, 17
+4 | LC4 -> DNp11 | N + C; direct | 104 | [570, 353] | 1, 1 | 0 | 1 of 182 | 1, 0, 0 | 2, 4 of 10 | 1, 6 | 1, 17
+5 | LC4 -> DNp04 | N + C; direct | 104 | [1064, 790] | 1, 1 | 0 | 1 of 84 | 0, 0, 0 | 0, 0 of 10 | 1, 6 | 1, 17
+6 | LPLC2 -> DNp06 | C or N | 210 | [518, 485] | 1, 1 | 0 | 2 of 416 | 1, 0, 0 | 1, 2 of 10 | 1, 15 | 1, 32
+7a | LPLC1 -> DNp03 | N + C; direct | 140 | [848, 45] | 0, 1 | 0 | 2 of 130 | 0, 0, 0 | 0, 0 of 10 | 0, 14 | 0, 38
+7b | LPLC4 -> DNp03 | N + C; direct | 110 | [926, 29] | 0, 0 | 0 | 1 of 130 | 0, 0, 0 | 0, 0 of 10 | 0, 16 | 0, 52
+7c | LC4 -> DNp03 | N + C; direct | 104 | [366, 7] | 0, 0 | 0 | 3 of 130 | 0, 0, 0 | 0, 0 of 10 | 0, 7 | 0, 18
+7d | LC22 -> DNp03 | N + C; direct | 89 | [155, 5] | 0, 0 | 0 | 5 of 130 | 0, 0, 0 | 0, 0 of 10 | 0, 2 | 0, 21
+8 | LPLC1 -> DNp06 | connection strong; link to slowing tested and negative | 140 | [514, 509] | 1, 1 | 0 | 1 of 416 | 1, 0, 0 | 1, 2 of 10 | 1, 13 | 1, 37
+13 | HSN+HSE -> DNp15 | N + C; direct | 4 | [42, 137] | 0, 1 | 0 | 5 of 61 | 0, 0, 0 | 0, 0 of 10 | 0, 0 | 0, 0
+14a | VS4+VS5+VS6 -> DNp20 | N + weak C | 6 | [48, 100] | 0, 1 | 0 | 7 of 30 | 0, 0, 0 | 0, 0 of 10 | 0, 0 | 1, 1
+14b | VS2+VS3 -> DNp22 | N + weak C | 4 | [42, 35] | 0, 1 | 0 | 12 of 55 | 0, 0, 0 | 0, 0 of 10 | 0, 0 | 1, 1
+30 | LHPV2g1 -> DNp06 | C; indirect | out of scope: the driver has no exciting synapse onto a member of the target
+32a | PFL3 -> DNa02 | C; direct | 24 | [258, 238] | 1, 1 | 0 | 1 of 344 | 1, 0, 0 | 1, 5 of 10 | 0, 5 | 0, 26
+32b | PFL3 -> DNa03 | C; direct | 24 | [244, 208] | 1, 1 | 0 | 5 of 306 | 1, 0, 0 | 1, 5 of 10 | 0, 5 | 0, 26
+33 | PFL2 -> DNa03 | C; direct | 12 | [661, 599] | 1, 1 | 0 | 1 of 306 | 1, 0, 0 | 1, 5 of 10 | 1, 5 | 1, 15
+35 | LAL013 -> DNa11 | not gradable | 2 | [102, 100] | 0, 1 | 0 | 6 of 329 | 1, 0, 1 | 1, 6 of 10 | 0, 0 | 1, 12
+12 | LC10a+LC10b+LC10c-1+LC10c-2+LC10d+LC10e+LC10f -> DNp09 | A neg: no response in the fly | out of scope: the driver has no exciting synapse onto a member of the target
+37 | oviIN -> oviDNb | A, inhibitory in the fly | out of scope: the driver has no exciting synapse onto a member of the target
+38 | pC1a+pC1b+pC1c+pC1d+pC1e -> oviDNb | A, inhibitory in the fly; likely indirect | 10 | [2, 1] | 0, 0 | 0 | 13 of 48 | 0, 0, 0 | 0, 0 of 10 | 0, 1 | 0, 22
+47a | VES041 -> DNa15 | C, opposite sign | out of scope: the driver has no exciting synapse onto a member of the target
+47b | VES041 -> DNb01 | C, opposite sign | out of scope: the driver has no exciting synapse onto a member of the target
+
+B1 | DNp09 (2) | reported: recruits (measured, strongest) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 2, 12
+B3 | MDN (4) | reported: recruits (measured, weakest) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 3, 5
+B4a | DNp42 (2) | reported: recruits (inferred needed) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 7, 12
+B4b | DNa01 (2) | reported: recruits (inferred needed) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 0
+B4c | DNb02 (4) | reported: recruits (inferred needed) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 0
+B4d | DNa02 (2) | reported: recruits (inferred needed) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 2
+B5a | oviDNb (2) | reported: not needed (inferred) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 0
+B5b | DNg11 (6) | reported: not needed (inferred) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 0
+B5c | DNg14 (2) | reported: not needed (inferred) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 0, 0
+B6 | DNp01 (2) | reported: not needed (cited) | RUN volley: other output types firing whole 0, with a member firing 0 | RUN trains: 2, 4

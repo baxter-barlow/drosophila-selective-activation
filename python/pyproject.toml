@@ -1,0 +1,19 @@
+[project]
+name = "tln"
+version = "0.1.0"
+description = "Threshold-linear networks: exact ground truth for small networks, and wiring statistics for large ones."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+strict = true
+files = ["tln", "tests", "scripts"]
+
+# These packages ship no type information. Their values are converted to typed numpy
+# arrays where they enter our code.
+[[tool.mypy.overrides]]
+module = ["scipy.*", "pandas.*", "pyarrow.*"]
+ignore_missing_imports = true

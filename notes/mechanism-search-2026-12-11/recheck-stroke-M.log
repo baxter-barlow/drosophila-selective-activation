@@ -1,0 +1,9 @@
+M as Mv@0.527: factor 0.527, threshold 307 synapses, signs turned by the vote 1035
+M [touch] 837 s: the stroke fires 1553 neurons in the mean draw set, 4 of 127 outputs; the two cells give [3.  1.3] spikes; strongest others ['GNG124_R', 'GNG124_L']
+M: 29 outputs that a pulse on half of a class or less can fire; the two cells ['SAD111_L', 'SAD112_c_L'] give [3.0, 1.3] spikes a stroke
+   ST1 the middle output needs 1.58 times the receptors: pass  (harder by a tenth 20, easier 6)
+   ST2 the named types, 2.79 times: pass  {'DNg29': 4.31, 'DNp01': 4.61, 'DNpe017': 2.77, 'DNp73': 1.93, 'DNp12': 1.6}
+   ST3 rank of touch among 0 other senses that are not bristles, by the named types: 1: not readable  (the next []; other bristles [])
+   ST4 silencing the two cells takes 0.25 of the rise over 20 outputs; the two strongest others 0.25, random pairs at most 0.00: FAIL  (the whole family 0.47, as many strongest others 0.53)
+   not marked: the middle output at each lag {0: 1.0, 10: 1.36, 20: 1.58, 30: 1.84, 50: 1.46, 80: 1.17, 150: 1.17}
+M: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' FALLS

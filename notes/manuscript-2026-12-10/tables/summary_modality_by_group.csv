@@ -1,0 +1,149 @@
+stimulus,output_group,n_targets,sensory_cell_class,targets_with_a_neuron_of_the_class,targets_where_the_class_has_most_neurons,stimulated_neurons_of_the_class
+"single volley, address (72)",DNb,1,AN,0,0,0
+"single volley, address (72)",DNb,1,gustatory,0,0,0
+"single volley, address (72)",DNb,1,hygrosensory,1,0,5
+"single volley, address (72)",DNb,1,mechanosensory,1,1,26
+"single volley, address (72)",DNb,1,olfactory,1,0,1
+"single volley, address (72)",DNb,1,unknown_sensory,0,0,0
+"single volley, address (72)",DNbe,1,AN,0,0,0
+"single volley, address (72)",DNbe,1,gustatory,0,0,0
+"single volley, address (72)",DNbe,1,hygrosensory,0,0,0
+"single volley, address (72)",DNbe,1,mechanosensory,1,1,26
+"single volley, address (72)",DNbe,1,olfactory,0,0,0
+"single volley, address (72)",DNbe,1,unknown_sensory,1,0,1
+"single volley, address (72)",DNg,33,AN,4,0,17
+"single volley, address (72)",DNg,33,gustatory,19,4,246
+"single volley, address (72)",DNg,33,hygrosensory,0,0,0
+"single volley, address (72)",DNg,33,mechanosensory,32,29,1543
+"single volley, address (72)",DNg,33,olfactory,0,0,0
+"single volley, address (72)",DNg,33,unknown_sensory,14,0,28
+"single volley, address (72)",DNge,22,AN,3,0,23
+"single volley, address (72)",DNge,22,gustatory,15,0,105
+"single volley, address (72)",DNge,22,hygrosensory,0,0,0
+"single volley, address (72)",DNge,22,mechanosensory,22,21,1180
+"single volley, address (72)",DNge,22,olfactory,0,0,0
+"single volley, address (72)",DNge,22,unknown_sensory,9,1,31
+"single volley, address (72)",DNp,10,AN,8,0,23
+"single volley, address (72)",DNp,10,gustatory,2,0,7
+"single volley, address (72)",DNp,10,hygrosensory,0,0,0
+"single volley, address (72)",DNp,10,mechanosensory,9,8,241
+"single volley, address (72)",DNp,10,olfactory,0,0,0
+"single volley, address (72)",DNp,10,unknown_sensory,2,2,21
+"single volley, address (72)",DNpe,3,AN,3,0,6
+"single volley, address (72)",DNpe,3,gustatory,3,3,109
+"single volley, address (72)",DNpe,3,hygrosensory,0,0,0
+"single volley, address (72)",DNpe,3,mechanosensory,2,0,5
+"single volley, address (72)",DNpe,3,olfactory,0,0,0
+"single volley, address (72)",DNpe,3,unknown_sensory,3,0,29
+"single volley, address (72)",motor: antennal_motor_neuron,1,AN,1,0,1
+"single volley, address (72)",motor: antennal_motor_neuron,1,gustatory,0,0,0
+"single volley, address (72)",motor: antennal_motor_neuron,1,hygrosensory,0,0,0
+"single volley, address (72)",motor: antennal_motor_neuron,1,mechanosensory,1,1,33
+"single volley, address (72)",motor: antennal_motor_neuron,1,olfactory,0,0,0
+"single volley, address (72)",motor: antennal_motor_neuron,1,unknown_sensory,1,0,1
+"single volley, address (72)",motor: neck_motor_neuron,1,AN,1,1,30
+"single volley, address (72)",motor: neck_motor_neuron,1,gustatory,0,0,0
+"single volley, address (72)",motor: neck_motor_neuron,1,hygrosensory,0,0,0
+"single volley, address (72)",motor: neck_motor_neuron,1,mechanosensory,0,0,0
+"single volley, address (72)",motor: neck_motor_neuron,1,olfactory,0,0,0
+"single volley, address (72)",motor: neck_motor_neuron,1,unknown_sensory,0,0,0
+"single volley, address (72)",all,72,AN,20,1,100
+"single volley, address (72)",all,72,gustatory,39,7,467
+"single volley, address (72)",all,72,hygrosensory,1,0,5
+"single volley, address (72)",all,72,mechanosensory,68,61,3054
+"single volley, address (72)",all,72,olfactory,1,0,1
+"single volley, address (72)",all,72,unknown_sensory,30,3,111
+"single volley, first only (5)",DNge,3,AN,0,0,0
+"single volley, first only (5)",DNge,3,gustatory,2,0,7
+"single volley, first only (5)",DNge,3,mechanosensory,3,3,63
+"single volley, first only (5)",DNge,3,unknown_sensory,3,0,15
+"single volley, first only (5)",DNpe,1,AN,1,0,2
+"single volley, first only (5)",DNpe,1,gustatory,1,1,29
+"single volley, first only (5)",DNpe,1,mechanosensory,0,0,0
+"single volley, first only (5)",DNpe,1,unknown_sensory,1,0,4
+"single volley, first only (5)",motor: ingestion_motor_neuron,1,AN,0,0,0
+"single volley, first only (5)",motor: ingestion_motor_neuron,1,gustatory,0,0,0
+"single volley, first only (5)",motor: ingestion_motor_neuron,1,mechanosensory,1,1,13
+"single volley, first only (5)",motor: ingestion_motor_neuron,1,unknown_sensory,1,0,4
+"single volley, first only (5)",all,5,AN,1,0,2
+"single volley, first only (5)",all,5,gustatory,3,1,36
+"single volley, first only (5)",all,5,mechanosensory,4,4,76
+"single volley, first only (5)",all,5,unknown_sensory,5,0,23
+guaranteed trains (154),DNa,1,AN,1,1,4
+guaranteed trains (154),DNa,1,gustatory,0,0,0
+guaranteed trains (154),DNa,1,mechanosensory,0,0,0
+guaranteed trains (154),DNa,1,olfactory,0,0,0
+guaranteed trains (154),DNa,1,thermosensory,0,0,0
+guaranteed trains (154),DNa,1,unknown_sensory,0,0,0
+guaranteed trains (154),DNb,2,AN,0,0,0
+guaranteed trains (154),DNb,2,gustatory,0,0,0
+guaranteed trains (154),DNb,2,mechanosensory,2,2,8
+guaranteed trains (154),DNb,2,olfactory,1,0,1
+guaranteed trains (154),DNb,2,thermosensory,1,0,2
+guaranteed trains (154),DNb,2,unknown_sensory,0,0,0
+guaranteed trains (154),DNbe,2,AN,1,0,2
+guaranteed trains (154),DNbe,2,gustatory,0,0,0
+guaranteed trains (154),DNbe,2,mechanosensory,2,2,8
+guaranteed trains (154),DNbe,2,olfactory,0,0,0
+guaranteed trains (154),DNbe,2,thermosensory,0,0,0
+guaranteed trains (154),DNbe,2,unknown_sensory,0,0,0
+guaranteed trains (154),DNd,1,AN,1,1,4
+guaranteed trains (154),DNd,1,gustatory,1,0,2
+guaranteed trains (154),DNd,1,mechanosensory,1,0,2
+guaranteed trains (154),DNd,1,olfactory,0,0,0
+guaranteed trains (154),DNd,1,thermosensory,0,0,0
+guaranteed trains (154),DNd,1,unknown_sensory,0,0,0
+guaranteed trains (154),DNde,2,AN,2,0,3
+guaranteed trains (154),DNde,2,gustatory,0,0,0
+guaranteed trains (154),DNde,2,mechanosensory,2,2,33
+guaranteed trains (154),DNde,2,olfactory,0,0,0
+guaranteed trains (154),DNde,2,thermosensory,0,0,0
+guaranteed trains (154),DNde,2,unknown_sensory,1,0,1
+guaranteed trains (154),DNg,62,AN,24,8,66
+guaranteed trains (154),DNg,62,gustatory,10,7,53
+guaranteed trains (154),DNg,62,mechanosensory,50,45,257
+guaranteed trains (154),DNg,62,olfactory,0,0,0
+guaranteed trains (154),DNg,62,thermosensory,0,0,0
+guaranteed trains (154),DNg,62,unknown_sensory,9,2,31
+guaranteed trains (154),DNge,51,AN,11,3,24
+guaranteed trains (154),DNge,51,gustatory,5,1,6
+guaranteed trains (154),DNge,51,mechanosensory,48,44,250
+guaranteed trains (154),DNge,51,olfactory,0,0,0
+guaranteed trains (154),DNge,51,thermosensory,0,0,0
+guaranteed trains (154),DNge,51,unknown_sensory,6,3,12
+guaranteed trains (154),DNp,16,AN,2,0,4
+guaranteed trains (154),DNp,16,gustatory,0,0,0
+guaranteed trains (154),DNp,16,mechanosensory,15,15,69
+guaranteed trains (154),DNp,16,olfactory,0,0,0
+guaranteed trains (154),DNp,16,thermosensory,0,0,0
+guaranteed trains (154),DNp,16,unknown_sensory,1,1,3
+guaranteed trains (154),DNpe,6,AN,2,0,2
+guaranteed trains (154),DNpe,6,gustatory,4,4,33
+guaranteed trains (154),DNpe,6,mechanosensory,3,2,20
+guaranteed trains (154),DNpe,6,olfactory,0,0,0
+guaranteed trains (154),DNpe,6,thermosensory,0,0,0
+guaranteed trains (154),DNpe,6,unknown_sensory,2,0,3
+guaranteed trains (154),motor: antennal_motor_neuron,3,AN,2,1,8
+guaranteed trains (154),motor: antennal_motor_neuron,3,gustatory,0,0,0
+guaranteed trains (154),motor: antennal_motor_neuron,3,mechanosensory,2,2,35
+guaranteed trains (154),motor: antennal_motor_neuron,3,olfactory,0,0,0
+guaranteed trains (154),motor: antennal_motor_neuron,3,thermosensory,0,0,0
+guaranteed trains (154),motor: antennal_motor_neuron,3,unknown_sensory,1,0,1
+guaranteed trains (154),motor: ingestion_motor_neuron,1,AN,0,0,0
+guaranteed trains (154),motor: ingestion_motor_neuron,1,gustatory,0,0,0
+guaranteed trains (154),motor: ingestion_motor_neuron,1,mechanosensory,1,1,11
+guaranteed trains (154),motor: ingestion_motor_neuron,1,olfactory,0,0,0
+guaranteed trains (154),motor: ingestion_motor_neuron,1,thermosensory,0,0,0
+guaranteed trains (154),motor: ingestion_motor_neuron,1,unknown_sensory,0,0,0
+guaranteed trains (154),motor: neck_motor_neuron,7,AN,7,7,37
+guaranteed trains (154),motor: neck_motor_neuron,7,gustatory,0,0,0
+guaranteed trains (154),motor: neck_motor_neuron,7,mechanosensory,0,0,0
+guaranteed trains (154),motor: neck_motor_neuron,7,olfactory,0,0,0
+guaranteed trains (154),motor: neck_motor_neuron,7,thermosensory,0,0,0
+guaranteed trains (154),motor: neck_motor_neuron,7,unknown_sensory,0,0,0
+guaranteed trains (154),all,154,AN,53,21,154
+guaranteed trains (154),all,154,gustatory,20,12,94
+guaranteed trains (154),all,154,mechanosensory,126,115,693
+guaranteed trains (154),all,154,olfactory,1,0,1
+guaranteed trains (154),all,154,thermosensory,1,0,2
+guaranteed trains (154),all,154,unknown_sensory,20,6,51

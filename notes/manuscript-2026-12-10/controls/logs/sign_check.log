@@ -1,0 +1,43 @@
+contradicted neurons: 4304 Counter({'model excites, central': 2429, 'model inhibits, central': 1741, 'model excites, sensory': 126, 'model inhibits, sensory': 8})
+
+sensory volleys, output addresses (72): 72 designs; with a contradicted neuron 39; with one the model makes inhibitory 1; with a central neuron the model makes excitatory 0
+   BM_Taste       model excites, sensory in 145
+   SA_VTV_6       model excites, sensory in 23
+   LgAG1          model excites, sensory in 15
+   LgAG2          model excites, sensory in 10
+   SA_DMT_ADMN_10 model excites, sensory in 5
+   SA_DMT_ADMN_11 model inhibits, sensory in 1
+
+sensory volleys, all addresses (667): 669 designs; with a contradicted neuron 179; with one the model makes inhibitory 32; with a central neuron the model makes excitatory 0
+   BM_Taste       model excites, sensory in 473
+   LgAG1          model excites, sensory in 81
+   SA_VTV_6       model excites, sensory in 56
+   LgAG2          model excites, sensory in 38
+   ORN_V          model inhibits, sensory in 26
+   SA_DMT_ADMN_10 model excites, sensory in 14
+   SA_DMT_ADMN_11 model inhibits, sensory in 6
+
+train sets (154): 154 designs; with a contradicted neuron 22; with one the model makes inhibitory 5; with a central neuron the model makes excitatory 0
+   SA_VTV_6       model excites, sensory in 21
+   BM_Taste       model excites, sensory in 11
+   LgAG1          model excites, sensory in 7
+   SA_DMT_ADMN_11 model inhibits, sensory in 3
+   SA_DMT_DMetaN_9 model inhibits, sensory in 2
+   SA_DMT_ADMN_10 model excites, sensory in 2
+   LgAG2          model excites, sensory in 1
+
+partner statuses: {'relaxation infeasible': 157, 'selective with all synapses intact': 147, 'relaxation feasible, no volley found': 34, "selective only with the target's output synapses removed": 24}
+
+partner volleys with a volley: 171 designs; with a contradicted neuron 23; with one the model makes inhibitory 0; with a central neuron the model makes excitatory 21
+   MTe01b         model excites, central in 10
+   BM_Taste       model excites, sensory in 7
+   AN_multi_92    model excites, central in 4
+   AN_GNG_40      model excites, central in 3
+   AN_LAL_1       model excites, central in 3
+   AN_GNG_71      model excites, central in 2
+   AN_GNG_IPS_1   model excites, central in 2
+   AN_GNG_69      model excites, central in 1
+   AN_GNG_129     model excites, central in 1
+   AN_GNG_111     model excites, central in 1
+
+cell-type addresses with has_address=yes: 251; with a contradicted type 27; with one the model makes inhibitory 0; with a central type the model makes excitatory 24; [('AN_GNG_40', 8), ('AN_GNG_152', 5), ('AN_multi_92', 4), ('AN_GNG_71', 3), ('AN_multi_128', 3), ('AN_GNG_154', 2), ('SA_VTV_6', 2), ('AN_GNG_151', 2), ('AN_GNG_FLA_2', 1), ('AN_GNG_SAD_29', 1)]

@@ -1,0 +1,3752 @@
+{
+ "pairs": [
+  {
+   "driver": "LC4",
+   "target": "DNp01",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 104,
+   "members": 2,
+   "onto_members": [
+    374.0,
+    431.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 40,
+    "output_types_at_162": [
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "alone": false
+   },
+   "rank": 2,
+   "partner_types": 107,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 4,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 3,
+    "one_with": 7
+   },
+   "volley": {
+    "other_neurons": 59,
+    "types_whole": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "types_any": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp103",
+     "DNp11",
+     "DNp35"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     334,
+     323,
+     328
+    ],
+    "types_whole": [
+     "CB0789",
+     "DNa13",
+     "DNb09",
+     "DNg40",
+     "DNg55",
+     "DNge036",
+     "DNge037",
+     "DNge041",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp70",
+     "DNpe045"
+    ],
+    "types_any": [
+     "CB0703",
+     "CB0789",
+     "DNa01",
+     "DNa13",
+     "DNb05",
+     "DNb09",
+     "DNg111",
+     "DNg40",
+     "DNg55",
+     "DNg74_b",
+     "DNge036",
+     "DNge037",
+     "DNge038",
+     "DNge041",
+     "DNge054",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp103",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp35",
+     "DNp70",
+     "DNpe021",
+     "DNpe023",
+     "DNpe024",
+     "DNpe037",
+     "DNpe045",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "1",
+   "grade": "A; direct",
+   "counted": true
+  },
+  {
+   "driver": "LPLC2",
+   "target": "DNp01",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 210,
+   "members": 2,
+   "onto_members": [
+    458.0,
+    622.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 69,
+    "output_types_at_162": [
+     "DNg40",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp35"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 107,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 4,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 3,
+    "one_with": 7
+   },
+   "volley": {
+    "other_neurons": 160,
+    "types_whole": [
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNge053",
+     "DNge119",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp35",
+     "DNp70",
+     "DNp71",
+     "DNpe042",
+     "DNpe045"
+    ],
+    "types_any": [
+     "DNa13",
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp34",
+     "DNp35",
+     "DNp55",
+     "DNp70",
+     "DNp71",
+     "DNpe025",
+     "DNpe042",
+     "DNpe045"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     586,
+     583,
+     585
+    ],
+    "types_whole": [
+     "DNb01",
+     "DNb05",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg93",
+     "DNg97",
+     "DNg98",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge131",
+     "DNp01",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp102",
+     "DNp103",
+     "DNp13",
+     "DNp31",
+     "DNp34",
+     "DNp45",
+     "DNp55",
+     "DNp70",
+     "DNpe016",
+     "DNpe020",
+     "DNpe025",
+     "DNpe040",
+     "DNpe042",
+     "DNpe045",
+     "DNpe056"
+    ],
+    "types_any": [
+     "DNa05",
+     "DNb01",
+     "DNb05",
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg45",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg86",
+     "DNg93",
+     "DNg97",
+     "DNg98",
+     "DNge038",
+     "DNge047",
+     "DNge053",
+     "DNge054",
+     "DNge082",
+     "DNge099",
+     "DNge119",
+     "DNge131",
+     "DNp01",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp102",
+     "DNp103",
+     "DNp13",
+     "DNp31",
+     "DNp34",
+     "DNp45",
+     "DNp55",
+     "DNp64",
+     "DNp70",
+     "DNp71",
+     "DNpe016",
+     "DNpe020",
+     "DNpe025",
+     "DNpe040",
+     "DNpe042",
+     "DNpe045",
+     "DNpe053",
+     "DNpe056"
+    ]
+   },
+   "row": "2",
+   "grade": "A; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC16",
+   "target": "MDN",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 151,
+   "members": 4,
+   "onto_members": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eligible": false,
+   "driver_sensory": 0,
+   "row": "9",
+   "grade": "A and B per abstract; indirect",
+   "counted": true
+  },
+  {
+   "driver": "LC9",
+   "target": "DNp09",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 179,
+   "members": 2,
+   "onto_members": [
+    866.0,
+    385.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 115,
+    "output_types_at_162": [
+     "DNp09"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 297,
+   "address": {
+    "part": "testA",
+    "exists": true,
+    "units": 4,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 1
+   },
+   "volley": {
+    "other_neurons": 236,
+    "types_whole": [
+     "DNg16",
+     "DNg40",
+     "DNge053",
+     "DNp01",
+     "DNp05",
+     "DNp09",
+     "DNp70",
+     "DNpe016",
+     "DNpe045"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa02",
+     "DNa03",
+     "DNa11",
+     "DNa13",
+     "DNg16",
+     "DNg40",
+     "DNge053",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp05",
+     "DNp06",
+     "DNp09",
+     "DNp103",
+     "DNp11",
+     "DNp53",
+     "DNp70",
+     "DNp71",
+     "DNpe016",
+     "DNpe024",
+     "DNpe037",
+     "DNpe042",
+     "DNpe045"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     761,
+     779,
+     780
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNbe004",
+     "DNde002",
+     "DNg100",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg43",
+     "DNg55",
+     "DNg90",
+     "DNg96",
+     "DNg98",
+     "DNge018",
+     "DNge043",
+     "DNge058",
+     "DNge088",
+     "DNp05",
+     "DNp07",
+     "DNp09",
+     "DNp101",
+     "DNp102",
+     "DNp11",
+     "DNp39",
+     "DNp45",
+     "DNp53",
+     "DNp64",
+     "DNp70",
+     "DNpe013",
+     "DNpe016",
+     "DNpe019",
+     "DNpe021",
+     "DNpe022",
+     "DNpe024",
+     "DNpe027",
+     "DNpe037"
+    ],
+    "types_any": [
+     "CB0804",
+     "DNa01",
+     "DNae002",
+     "DNb01",
+     "DNb09",
+     "DNbe001",
+     "DNbe004",
+     "DNde002",
+     "DNg100",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg34",
+     "DNg43",
+     "DNg45",
+     "DNg49",
+     "DNg52",
+     "DNg55",
+     "DNg75",
+     "DNg88",
+     "DNg90",
+     "DNg96",
+     "DNg98",
+     "DNge007",
+     "DNge018",
+     "DNge026",
+     "DNge040",
+     "DNge043",
+     "DNge053",
+     "DNge058",
+     "DNge088",
+     "DNge099",
+     "DNge119",
+     "DNge124",
+     "DNge136",
+     "DNge138",
+     "DNp05",
+     "DNp07",
+     "DNp08",
+     "DNp09",
+     "DNp101",
+     "DNp102",
+     "DNp11",
+     "DNp18",
+     "DNp31",
+     "DNp39",
+     "DNp45",
+     "DNp51",
+     "DNp53",
+     "DNp64",
+     "DNp68",
+     "DNp70",
+     "DNp71",
+     "DNp73",
+     "DNpe004",
+     "DNpe005",
+     "DNpe013",
+     "DNpe014",
+     "DNpe016",
+     "DNpe019",
+     "DNpe021",
+     "DNpe022",
+     "DNpe024",
+     "DNpe027",
+     "DNpe037",
+     "DNpe040",
+     "DNpe042",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "10",
+   "grade": "A; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC11",
+   "target": "DNp09",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 127,
+   "members": 2,
+   "onto_members": [
+    0.0,
+    0.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "row": "11",
+   "grade": "A, only with a sparse strong driver; indirect",
+   "counted": true
+  },
+  {
+   "driver": "JO-A1+JO-A2+JO-A3+JO-A4+JO-A5+JO-B1_a+JO-B1_b+JO-B1_c+JO-B2+JO-B3+JO-B4_a+JO-B4_b",
+   "target": "DNp01",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 358,
+   "members": 2,
+   "onto_members": [
+    36.0,
+    146.0
+   ],
+   "eligible": true,
+   "driver_sensory": 358,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 4,
+    "output_types_at_162": [],
+    "alone": false
+   },
+   "rank": 6,
+   "partner_types": 107,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 4,
+    "in_fewest": true,
+    "one_with_driver": true
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 3,
+    "one_with": 6
+   },
+   "volley": {
+    "other_neurons": 4,
+    "types_whole": [],
+    "types_any": [
+     "DNg24",
+     "DNg29"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     143,
+     144,
+     145
+    ],
+    "types_whole": [
+     "DNb05",
+     "DNb06",
+     "DNg29",
+     "DNg56",
+     "DNg99",
+     "DNp12"
+    ],
+    "types_any": [
+     "DNb05",
+     "DNb06",
+     "DNbe001",
+     "DNg24",
+     "DNg29",
+     "DNg56",
+     "DNg99",
+     "DNge091",
+     "DNge113",
+     "DNge130",
+     "DNge145",
+     "DNp01",
+     "DNp103",
+     "DNp11",
+     "DNp12",
+     "DNp18",
+     "DNp40",
+     "DNp55",
+     "DNpe014"
+    ]
+   },
+   "row": "16",
+   "grade": "A; direct, electrical in the fly",
+   "counted": true
+  },
+  {
+   "driver": "pC1a+pC1b+pC1c+pC1d+pC1e",
+   "target": "DNp09",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 10,
+   "members": 2,
+   "onto_members": [
+    2.0,
+    1.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": false,
+    "other_neurons_at_162": 12,
+    "output_types_at_162": [
+     "DNp37"
+    ],
+    "alone": false
+   },
+   "rank": 153,
+   "partner_types": 297,
+   "address": {
+    "part": "testA",
+    "exists": true,
+    "units": 4,
+    "in_fewest": false,
+    "one_with_driver": true
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 1
+   },
+   "volley": {
+    "other_neurons": 13,
+    "types_whole": [
+     "DNp37"
+    ],
+    "types_any": [
+     "DNp37"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     365,
+     367,
+     387
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa02",
+     "DNa06",
+     "DNa11",
+     "DNa16",
+     "DNbe001",
+     "DNbe006",
+     "DNg100",
+     "DNg105",
+     "DNg111",
+     "DNg16",
+     "DNg52",
+     "DNg70",
+     "DNg75",
+     "DNge033",
+     "DNge037",
+     "DNge046",
+     "DNge079",
+     "DNp37",
+     "DNp60",
+     "DNp68",
+     "DNpe016"
+    ],
+    "types_any": [
+     "CB0706",
+     "CB0901",
+     "CB0918",
+     "DNa01",
+     "DNa02",
+     "DNa06",
+     "DNa10",
+     "DNa11",
+     "DNa16",
+     "DNae002",
+     "DNb01",
+     "DNb08",
+     "DNbe001",
+     "DNbe006",
+     "DNg100",
+     "DNg105",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg39",
+     "DNg43",
+     "DNg52",
+     "DNg70",
+     "DNg75",
+     "DNg88",
+     "DNge006",
+     "DNge007",
+     "DNge018",
+     "DNge033",
+     "DNge037",
+     "DNge043",
+     "DNge046",
+     "DNge079",
+     "DNge138",
+     "DNp18",
+     "DNp19",
+     "DNp37",
+     "DNp54",
+     "DNp60",
+     "DNp62",
+     "DNp68",
+     "DNp73",
+     "DNpe005",
+     "DNpe016",
+     "DNpe053"
+    ]
+   },
+   "row": "42",
+   "grade": "A; mostly indirect; male brains",
+   "counted": true
+  },
+  {
+   "driver": "CL062_a+CL062_b",
+   "target": "DNpe050",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 17,
+   "members": 2,
+   "onto_members": [
+    376.0,
+    452.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 3,
+    "output_types_at_162": [
+     "DNpe050"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 160,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 2,
+    "in_fewest": true,
+    "one_with_driver": true
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 5
+   },
+   "volley": {
+    "other_neurons": 9,
+    "types_whole": [
+     "DNg74_b",
+     "DNpe050"
+    ],
+    "types_any": [
+     "DNg74_b",
+     "DNp34",
+     "DNpe050"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     185,
+     172,
+     186
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa16",
+     "DNae002",
+     "DNae005",
+     "DNae007",
+     "DNb08",
+     "DNbe003",
+     "DNde003",
+     "DNg100",
+     "DNg101",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg39",
+     "DNg55",
+     "DNg74_b",
+     "DNg75",
+     "DNg96",
+     "DNg97",
+     "DNge007",
+     "DNge018",
+     "DNge037",
+     "DNge050",
+     "DNp45",
+     "DNp60",
+     "DNp67",
+     "DNpe025",
+     "DNpe050"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa02",
+     "DNa04",
+     "DNa06",
+     "DNa11",
+     "DNa16",
+     "DNae002",
+     "DNae005",
+     "DNae007",
+     "DNb08",
+     "DNbe003",
+     "DNde003",
+     "DNde005",
+     "DNg100",
+     "DNg101",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg39",
+     "DNg43",
+     "DNg44",
+     "DNg52",
+     "DNg55",
+     "DNg74_b",
+     "DNg75",
+     "DNg90",
+     "DNg91",
+     "DNg96",
+     "DNg97",
+     "DNge007",
+     "DNge018",
+     "DNge037",
+     "DNge040",
+     "DNge041",
+     "DNge043",
+     "DNge050",
+     "DNge079",
+     "DNp01",
+     "DNp34",
+     "DNp45",
+     "DNp60",
+     "DNp67",
+     "DNp70",
+     "DNpe025",
+     "DNpe042",
+     "DNpe050"
+    ]
+   },
+   "row": "45",
+   "grade": "A and B; direct",
+   "counted": true
+  },
+  {
+   "driver": "CL062_a+CL062_b",
+   "target": "DNp60",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 17,
+   "members": 2,
+   "onto_members": [
+    41.0,
+    96.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 5,
+    "output_types_at_162": [
+     "DNpe050"
+    ],
+    "alone": false
+   },
+   "rank": 2,
+   "partner_types": 88,
+   "address": {
+    "part": "testB",
+    "exists": true,
+    "units": 8,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 7,
+    "one_with": 8
+   },
+   "volley": {
+    "other_neurons": 9,
+    "types_whole": [
+     "DNg74_b",
+     "DNpe050"
+    ],
+    "types_any": [
+     "DNg74_b",
+     "DNp34",
+     "DNpe050"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     185,
+     172,
+     186
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa16",
+     "DNae002",
+     "DNae005",
+     "DNae007",
+     "DNb08",
+     "DNbe003",
+     "DNde003",
+     "DNg100",
+     "DNg101",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg39",
+     "DNg55",
+     "DNg74_b",
+     "DNg75",
+     "DNg96",
+     "DNg97",
+     "DNge007",
+     "DNge018",
+     "DNge037",
+     "DNge050",
+     "DNp45",
+     "DNp60",
+     "DNp67",
+     "DNpe025",
+     "DNpe050"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa02",
+     "DNa04",
+     "DNa06",
+     "DNa11",
+     "DNa16",
+     "DNae002",
+     "DNae005",
+     "DNae007",
+     "DNb08",
+     "DNbe003",
+     "DNde003",
+     "DNde005",
+     "DNg100",
+     "DNg101",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg39",
+     "DNg43",
+     "DNg44",
+     "DNg52",
+     "DNg55",
+     "DNg74_b",
+     "DNg75",
+     "DNg90",
+     "DNg91",
+     "DNg96",
+     "DNg97",
+     "DNge007",
+     "DNge018",
+     "DNge037",
+     "DNge040",
+     "DNge041",
+     "DNge043",
+     "DNge050",
+     "DNge079",
+     "DNp01",
+     "DNp34",
+     "DNp45",
+     "DNp60",
+     "DNp67",
+     "DNp70",
+     "DNpe025",
+     "DNpe042",
+     "DNpe050"
+    ]
+   },
+   "row": "46",
+   "grade": "A and B; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC4",
+   "target": "DNp02",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 104,
+   "members": 2,
+   "onto_members": [
+    525.0,
+    476.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 40,
+    "output_types_at_162": [
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 93,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 2,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 2,
+    "one_with": 8
+   },
+   "volley": {
+    "other_neurons": 59,
+    "types_whole": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "types_any": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp103",
+     "DNp11",
+     "DNp35"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     334,
+     323,
+     328
+    ],
+    "types_whole": [
+     "CB0789",
+     "DNa13",
+     "DNb09",
+     "DNg40",
+     "DNg55",
+     "DNge036",
+     "DNge037",
+     "DNge041",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp70",
+     "DNpe045"
+    ],
+    "types_any": [
+     "CB0703",
+     "CB0789",
+     "DNa01",
+     "DNa13",
+     "DNb05",
+     "DNb09",
+     "DNg111",
+     "DNg40",
+     "DNg55",
+     "DNg74_b",
+     "DNge036",
+     "DNge037",
+     "DNge038",
+     "DNge041",
+     "DNge054",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp103",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp35",
+     "DNp70",
+     "DNpe021",
+     "DNpe023",
+     "DNpe024",
+     "DNpe037",
+     "DNpe045",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "3",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC4",
+   "target": "DNp11",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 104,
+   "members": 2,
+   "onto_members": [
+    570.0,
+    353.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 40,
+    "output_types_at_162": [
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 182,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 2,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 2,
+    "one_with": 4
+   },
+   "volley": {
+    "other_neurons": 59,
+    "types_whole": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "types_any": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp103",
+     "DNp11",
+     "DNp35"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     334,
+     323,
+     328
+    ],
+    "types_whole": [
+     "CB0789",
+     "DNa13",
+     "DNb09",
+     "DNg40",
+     "DNg55",
+     "DNge036",
+     "DNge037",
+     "DNge041",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp70",
+     "DNpe045"
+    ],
+    "types_any": [
+     "CB0703",
+     "CB0789",
+     "DNa01",
+     "DNa13",
+     "DNb05",
+     "DNb09",
+     "DNg111",
+     "DNg40",
+     "DNg55",
+     "DNg74_b",
+     "DNge036",
+     "DNge037",
+     "DNge038",
+     "DNge041",
+     "DNge054",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp103",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp35",
+     "DNp70",
+     "DNpe021",
+     "DNpe023",
+     "DNpe024",
+     "DNpe037",
+     "DNpe045",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "4",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC4",
+   "target": "DNp04",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 104,
+   "members": 2,
+   "onto_members": [
+    1064.0,
+    790.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 40,
+    "output_types_at_162": [
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 84,
+   "address": {
+    "part": "testA",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 59,
+    "types_whole": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "types_any": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp103",
+     "DNp11",
+     "DNp35"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     334,
+     323,
+     328
+    ],
+    "types_whole": [
+     "CB0789",
+     "DNa13",
+     "DNb09",
+     "DNg40",
+     "DNg55",
+     "DNge036",
+     "DNge037",
+     "DNge041",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp70",
+     "DNpe045"
+    ],
+    "types_any": [
+     "CB0703",
+     "CB0789",
+     "DNa01",
+     "DNa13",
+     "DNb05",
+     "DNb09",
+     "DNg111",
+     "DNg40",
+     "DNg55",
+     "DNg74_b",
+     "DNge036",
+     "DNge037",
+     "DNge038",
+     "DNge041",
+     "DNge054",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp103",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp35",
+     "DNp70",
+     "DNpe021",
+     "DNpe023",
+     "DNpe024",
+     "DNpe037",
+     "DNpe045",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "5",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LPLC2",
+   "target": "DNp06",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 210,
+   "members": 2,
+   "onto_members": [
+    518.0,
+    485.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 69,
+    "output_types_at_162": [
+     "DNg40",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp35"
+    ],
+    "alone": false
+   },
+   "rank": 2,
+   "partner_types": 416,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 1,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 2
+   },
+   "volley": {
+    "other_neurons": 160,
+    "types_whole": [
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNge053",
+     "DNge119",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp35",
+     "DNp70",
+     "DNp71",
+     "DNpe042",
+     "DNpe045"
+    ],
+    "types_any": [
+     "DNa13",
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp04",
+     "DNp06",
+     "DNp103",
+     "DNp34",
+     "DNp35",
+     "DNp55",
+     "DNp70",
+     "DNp71",
+     "DNpe025",
+     "DNpe042",
+     "DNpe045"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     586,
+     583,
+     585
+    ],
+    "types_whole": [
+     "DNb01",
+     "DNb05",
+     "DNg108",
+     "DNg40",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg93",
+     "DNg97",
+     "DNg98",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge131",
+     "DNp01",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp102",
+     "DNp103",
+     "DNp13",
+     "DNp31",
+     "DNp34",
+     "DNp45",
+     "DNp55",
+     "DNp70",
+     "DNpe016",
+     "DNpe020",
+     "DNpe025",
+     "DNpe040",
+     "DNpe042",
+     "DNpe045",
+     "DNpe056"
+    ],
+    "types_any": [
+     "DNa05",
+     "DNb01",
+     "DNb05",
+     "DNg100",
+     "DNg108",
+     "DNg40",
+     "DNg45",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg86",
+     "DNg93",
+     "DNg97",
+     "DNg98",
+     "DNge038",
+     "DNge047",
+     "DNge053",
+     "DNge054",
+     "DNge082",
+     "DNge099",
+     "DNge119",
+     "DNge131",
+     "DNp01",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp102",
+     "DNp103",
+     "DNp13",
+     "DNp31",
+     "DNp34",
+     "DNp45",
+     "DNp55",
+     "DNp64",
+     "DNp70",
+     "DNp71",
+     "DNpe016",
+     "DNpe020",
+     "DNpe025",
+     "DNpe040",
+     "DNpe042",
+     "DNpe045",
+     "DNpe053",
+     "DNpe056"
+    ]
+   },
+   "row": "6",
+   "grade": "C or N",
+   "counted": true
+  },
+  {
+   "driver": "LPLC1",
+   "target": "DNp03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 140,
+   "members": 2,
+   "onto_members": [
+    848.0,
+    45.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 64,
+    "output_types_at_162": [
+     "DNp06",
+     "DNp35"
+    ],
+    "alone": false
+   },
+   "rank": 2,
+   "partner_types": 130,
+   "address": {
+    "part": "development",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 223,
+    "types_whole": [
+     "DNg100",
+     "DNg108",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNge053",
+     "DNge119",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp35",
+     "DNp64",
+     "DNp69"
+    ],
+    "types_any": [
+     "DNa07",
+     "DNa13",
+     "DNb09",
+     "DNg100",
+     "DNg108",
+     "DNg111",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg98",
+     "DNge053",
+     "DNge119",
+     "DNp03",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp34",
+     "DNp35",
+     "DNp64",
+     "DNp69",
+     "DNpe040",
+     "DNpe045"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     1049,
+     1044,
+     1037
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa04",
+     "DNa05",
+     "DNa07",
+     "DNa09",
+     "DNae002",
+     "DNae003",
+     "DNae004",
+     "DNbe004",
+     "DNg100",
+     "DNg108",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg52",
+     "DNg55",
+     "DNg70",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg91",
+     "DNg97",
+     "DNg98",
+     "DNge053",
+     "DNge119",
+     "DNge136",
+     "DNge138",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp35",
+     "DNp45",
+     "DNp64",
+     "DNp68",
+     "DNp69",
+     "DNpe020",
+     "DNpe040",
+     "DNpe045"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa04",
+     "DNa05",
+     "DNa07",
+     "DNa09",
+     "DNa13",
+     "DNae002",
+     "DNae003",
+     "DNae004",
+     "DNae007",
+     "DNb01",
+     "DNb05",
+     "DNb08",
+     "DNb09",
+     "DNbe004",
+     "DNbe005",
+     "DNbe006",
+     "DNg01",
+     "DNg02_e",
+     "DNg100",
+     "DNg104",
+     "DNg108",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg42",
+     "DNg43",
+     "DNg44",
+     "DNg52",
+     "DNg55",
+     "DNg70",
+     "DNg71",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg91",
+     "DNg93",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge026",
+     "DNge036",
+     "DNge040",
+     "DNge041",
+     "DNge043",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge136",
+     "DNge138",
+     "DNp03",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp08",
+     "DNp09",
+     "DNp102",
+     "DNp103",
+     "DNp11",
+     "DNp23",
+     "DNp27",
+     "DNp34",
+     "DNp35",
+     "DNp45",
+     "DNp64",
+     "DNp68",
+     "DNp69",
+     "DNpe014",
+     "DNpe016",
+     "DNpe020",
+     "DNpe027",
+     "DNpe031",
+     "DNpe037",
+     "DNpe040",
+     "DNpe045",
+     "DNpe053",
+     "DNpe056"
+    ]
+   },
+   "row": "7a",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LPLC4",
+   "target": "DNp03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 110,
+   "members": 2,
+   "onto_members": [
+    926.0,
+    29.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": false,
+    "other_neurons_at_162": 127,
+    "output_types_at_162": [
+     "DNa10",
+     "DNb05",
+     "DNbe001",
+     "DNbe007",
+     "DNge054",
+     "DNp05",
+     "DNp07",
+     "DNp26",
+     "DNp31",
+     "DNp57"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 130,
+   "address": {
+    "part": "development",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 220,
+    "types_whole": [
+     "DNa02",
+     "DNa03",
+     "DNa04",
+     "DNa11",
+     "DNa13",
+     "DNa16",
+     "DNb05",
+     "DNbe001",
+     "DNbe007",
+     "DNge054",
+     "DNp05",
+     "DNp07",
+     "DNp18",
+     "DNp26",
+     "DNp31",
+     "DNpe021"
+    ],
+    "types_any": [
+     "DNa02",
+     "DNa03",
+     "DNa04",
+     "DNa10",
+     "DNa11",
+     "DNa13",
+     "DNa16",
+     "DNb05",
+     "DNbe001",
+     "DNbe007",
+     "DNg04",
+     "DNg35",
+     "DNg82",
+     "DNg99",
+     "DNge054",
+     "DNp03",
+     "DNp05",
+     "DNp07",
+     "DNp10",
+     "DNp18",
+     "DNp26",
+     "DNp31",
+     "DNp47",
+     "DNp57",
+     "DNp73",
+     "DNpe021",
+     "aSP22"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     927,
+     894,
+     905
+    ],
+    "types_whole": [
+     "CB0886",
+     "DNa02",
+     "DNa03",
+     "DNa04",
+     "DNa10",
+     "DNa11",
+     "DNa13",
+     "DNae005",
+     "DNb05",
+     "DNb06",
+     "DNbe001",
+     "DNbe007",
+     "DNg35",
+     "DNg44",
+     "DNg55",
+     "DNg57",
+     "DNg79",
+     "DNg82",
+     "DNg99",
+     "DNge008",
+     "DNge037",
+     "DNge041",
+     "DNge054",
+     "DNge060",
+     "DNge069",
+     "DNge083",
+     "DNge101",
+     "DNge124",
+     "DNge125",
+     "DNge138",
+     "DNp05",
+     "DNp07",
+     "DNp104",
+     "DNp18",
+     "DNp19",
+     "DNp26",
+     "DNp31",
+     "DNp47",
+     "DNp54",
+     "DNp56",
+     "DNp57",
+     "DNp68",
+     "DNp73",
+     "DNpe002",
+     "DNpe005",
+     "DNpe014",
+     "DNpe017",
+     "DNpe021",
+     "DNpe023",
+     "DNpe056",
+     "MDN",
+     "aSP22"
+    ],
+    "types_any": [
+     "CB0886",
+     "CB4212",
+     "DNa02",
+     "DNa03",
+     "DNa04",
+     "DNa10",
+     "DNa11",
+     "DNa13",
+     "DNa15",
+     "DNae001",
+     "DNae005",
+     "DNae006",
+     "DNb05",
+     "DNb06",
+     "DNb09",
+     "DNbe001",
+     "DNbe007",
+     "DNg04",
+     "DNg05_a",
+     "DNg104",
+     "DNg110",
+     "DNg111",
+     "DNg13",
+     "DNg35",
+     "DNg44",
+     "DNg51",
+     "DNg55",
+     "DNg56",
+     "DNg57",
+     "DNg70",
+     "DNg71",
+     "DNg79",
+     "DNg82",
+     "DNg88",
+     "DNg99",
+     "DNge008",
+     "DNge037",
+     "DNge041",
+     "DNge043",
+     "DNge045",
+     "DNge054",
+     "DNge060",
+     "DNge069",
+     "DNge083",
+     "DNge101",
+     "DNge124",
+     "DNge125",
+     "DNge138",
+     "DNp03",
+     "DNp05",
+     "DNp07",
+     "DNp10",
+     "DNp104",
+     "DNp18",
+     "DNp19",
+     "DNp26",
+     "DNp31",
+     "DNp34",
+     "DNp47",
+     "DNp54",
+     "DNp56",
+     "DNp57",
+     "DNp68",
+     "DNp73",
+     "DNpe001",
+     "DNpe002",
+     "DNpe005",
+     "DNpe014",
+     "DNpe017",
+     "DNpe021",
+     "DNpe023",
+     "DNpe027",
+     "DNpe053",
+     "DNpe056",
+     "MDN",
+     "aSP22"
+    ]
+   },
+   "row": "7b",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC4",
+   "target": "DNp03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 104,
+   "members": 2,
+   "onto_members": [
+    366.0,
+    7.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": false,
+    "other_neurons_at_162": 41,
+    "output_types_at_162": [
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "alone": false
+   },
+   "rank": 3,
+   "partner_types": 130,
+   "address": {
+    "part": "development",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 59,
+    "types_whole": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp11"
+    ],
+    "types_any": [
+     "DNg108",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp103",
+     "DNp11",
+     "DNp35"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     334,
+     323,
+     328
+    ],
+    "types_whole": [
+     "CB0789",
+     "DNa13",
+     "DNb09",
+     "DNg40",
+     "DNg55",
+     "DNge036",
+     "DNge037",
+     "DNge041",
+     "DNge119",
+     "DNp01",
+     "DNp02",
+     "DNp04",
+     "DNp05",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp70",
+     "DNpe045"
+    ],
+    "types_any": [
+     "CB0703",
+     "CB0789",
+     "DNa01",
+     "DNa13",
+     "DNb05",
+     "DNb09",
+     "DNg111",
+     "DNg40",
+     "DNg55",
+     "DNg74_b",
+     "DNge036",
+     "DNge037",
+     "DNge038",
+     "DNge041",
+     "DNge054",
+     "DNge119",
+     "DNge124",
+     "DNp01",
+     "DNp02",
+     "DNp03",
+     "DNp04",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp103",
+     "DNp104",
+     "DNp11",
+     "DNp18",
+     "DNp35",
+     "DNp70",
+     "DNpe021",
+     "DNpe023",
+     "DNpe024",
+     "DNpe037",
+     "DNpe045",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "7c",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LC22",
+   "target": "DNp03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 89,
+   "members": 2,
+   "onto_members": [
+    155.0,
+    5.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": false,
+    "other_neurons_at_162": 41,
+    "output_types_at_162": [
+     "DNp26"
+    ],
+    "alone": false
+   },
+   "rank": 5,
+   "partner_types": 130,
+   "address": {
+    "part": "development",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 47,
+    "types_whole": [
+     "DNp05",
+     "DNp26"
+    ],
+    "types_any": [
+     "DNbe001",
+     "DNp03",
+     "DNp05",
+     "DNp26"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     384,
+     389,
+     384
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa02",
+     "DNa03",
+     "DNa10",
+     "DNa13",
+     "DNae009",
+     "DNb09",
+     "DNbe001",
+     "DNbe004",
+     "DNg108",
+     "DNg70",
+     "DNg74_a",
+     "DNg82",
+     "DNp05",
+     "DNp104",
+     "DNp26",
+     "DNp73",
+     "DNpe022",
+     "DNpe023",
+     "DNpe037",
+     "MDN"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa02",
+     "DNa03",
+     "DNa04",
+     "DNa05",
+     "DNa10",
+     "DNa11",
+     "DNa13",
+     "DNae007",
+     "DNae009",
+     "DNb09",
+     "DNbe001",
+     "DNbe004",
+     "DNg01",
+     "DNg04",
+     "DNg108",
+     "DNg70",
+     "DNg74_a",
+     "DNg82",
+     "DNge041",
+     "DNge054",
+     "DNp03",
+     "DNp05",
+     "DNp06",
+     "DNp104",
+     "DNp26",
+     "DNp35",
+     "DNp63",
+     "DNp73",
+     "DNpe017",
+     "DNpe022",
+     "DNpe023",
+     "DNpe037",
+     "DNpe053",
+     "MDN"
+    ]
+   },
+   "row": "7d",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LPLC1",
+   "target": "DNp06",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 140,
+   "members": 2,
+   "onto_members": [
+    514.0,
+    509.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 63,
+    "output_types_at_162": [
+     "DNp06",
+     "DNp35"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 416,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 1,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 2
+   },
+   "volley": {
+    "other_neurons": 223,
+    "types_whole": [
+     "DNg100",
+     "DNg108",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNge053",
+     "DNge119",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp35",
+     "DNp64",
+     "DNp69"
+    ],
+    "types_any": [
+     "DNa07",
+     "DNa13",
+     "DNb09",
+     "DNg100",
+     "DNg108",
+     "DNg111",
+     "DNg55",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg98",
+     "DNge053",
+     "DNge119",
+     "DNp03",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp34",
+     "DNp35",
+     "DNp64",
+     "DNp69",
+     "DNpe040",
+     "DNpe045"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     1049,
+     1044,
+     1037
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa04",
+     "DNa05",
+     "DNa07",
+     "DNa09",
+     "DNae002",
+     "DNae003",
+     "DNae004",
+     "DNbe004",
+     "DNg100",
+     "DNg108",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg52",
+     "DNg55",
+     "DNg70",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg91",
+     "DNg97",
+     "DNg98",
+     "DNge053",
+     "DNge119",
+     "DNge136",
+     "DNge138",
+     "DNp05",
+     "DNp06",
+     "DNp103",
+     "DNp11",
+     "DNp35",
+     "DNp45",
+     "DNp64",
+     "DNp68",
+     "DNp69",
+     "DNpe020",
+     "DNpe040",
+     "DNpe045"
+    ],
+    "types_any": [
+     "DNa01",
+     "DNa04",
+     "DNa05",
+     "DNa07",
+     "DNa09",
+     "DNa13",
+     "DNae002",
+     "DNae003",
+     "DNae004",
+     "DNae007",
+     "DNb01",
+     "DNb05",
+     "DNb08",
+     "DNb09",
+     "DNbe004",
+     "DNbe005",
+     "DNbe006",
+     "DNg01",
+     "DNg02_e",
+     "DNg100",
+     "DNg104",
+     "DNg108",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg42",
+     "DNg43",
+     "DNg44",
+     "DNg52",
+     "DNg55",
+     "DNg70",
+     "DNg71",
+     "DNg74_a",
+     "DNg74_b",
+     "DNg91",
+     "DNg93",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge026",
+     "DNge036",
+     "DNge040",
+     "DNge041",
+     "DNge043",
+     "DNge053",
+     "DNge099",
+     "DNge119",
+     "DNge136",
+     "DNge138",
+     "DNp03",
+     "DNp05",
+     "DNp06",
+     "DNp07",
+     "DNp08",
+     "DNp09",
+     "DNp102",
+     "DNp103",
+     "DNp11",
+     "DNp23",
+     "DNp27",
+     "DNp34",
+     "DNp35",
+     "DNp45",
+     "DNp64",
+     "DNp68",
+     "DNp69",
+     "DNpe014",
+     "DNpe016",
+     "DNpe020",
+     "DNpe027",
+     "DNpe031",
+     "DNpe037",
+     "DNpe040",
+     "DNpe045",
+     "DNpe053",
+     "DNpe056"
+    ]
+   },
+   "row": "8",
+   "grade": "connection strong; link to slowing tested and negative",
+   "counted": true
+  },
+  {
+   "driver": "HSN+HSE",
+   "target": "DNp15",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 4,
+   "members": 2,
+   "onto_members": [
+    42.0,
+    137.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 0,
+    "output_types_at_162": [],
+    "alone": false
+   },
+   "rank": 5,
+   "partner_types": 61,
+   "address": {
+    "part": "testA",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [],
+    "types_any": []
+   },
+   "trains": {
+    "other_neurons": [
+     8,
+     8,
+     8
+    ],
+    "types_whole": [],
+    "types_any": [
+     "DNp15"
+    ]
+   },
+   "row": "13",
+   "grade": "N + C; direct",
+   "counted": true
+  },
+  {
+   "driver": "VS4+VS5+VS6",
+   "target": "DNp20",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 6,
+   "members": 2,
+   "onto_members": [
+    48.0,
+    100.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 0,
+    "output_types_at_162": [],
+    "alone": false
+   },
+   "rank": 7,
+   "partner_types": 30,
+   "address": {
+    "part": "testB",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [],
+    "types_any": []
+   },
+   "trains": {
+    "other_neurons": [
+     4,
+     4,
+     4
+    ],
+    "types_whole": [
+     "DNb06",
+     "DNp20"
+    ],
+    "types_any": [
+     "DNb06",
+     "DNp20"
+    ]
+   },
+   "row": "14a",
+   "grade": "N + weak C",
+   "counted": true
+  },
+  {
+   "driver": "VS2+VS3",
+   "target": "DNp22",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 4,
+   "members": 2,
+   "onto_members": [
+    42.0,
+    35.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 0,
+    "output_types_at_162": [],
+    "alone": false
+   },
+   "rank": 12,
+   "partner_types": 55,
+   "address": {
+    "part": "development",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [],
+    "types_any": []
+   },
+   "trains": {
+    "other_neurons": [
+     9,
+     9,
+     9
+    ],
+    "types_whole": [
+     "DNge043",
+     "DNp22"
+    ],
+    "types_any": [
+     "DNge043",
+     "DNp22"
+    ]
+   },
+   "row": "14b",
+   "grade": "N + weak C",
+   "counted": true
+  },
+  {
+   "driver": "LHPV2g1",
+   "target": "DNp06",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 4,
+   "members": 2,
+   "onto_members": [
+    0.0,
+    0.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "row": "30",
+   "grade": "C; indirect",
+   "counted": true
+  },
+  {
+   "driver": "PFL3",
+   "target": "DNa02",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 24,
+   "members": 2,
+   "onto_members": [
+    258.0,
+    238.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 53,
+    "output_types_at_162": [
+     "DNa02",
+     "DNa03",
+     "DNb01",
+     "DNpe016"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 344,
+   "address": {
+    "part": "testB",
+    "exists": true,
+    "units": 2,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 5
+   },
+   "volley": {
+    "other_neurons": 61,
+    "types_whole": [
+     "DNae002",
+     "DNb01",
+     "DNg97",
+     "DNge053",
+     "DNpe016"
+    ],
+    "types_any": [
+     "DNae002",
+     "DNb01",
+     "DNbe006",
+     "DNg97",
+     "DNge053",
+     "DNp102",
+     "DNpe016"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     346,
+     335,
+     341
+    ],
+    "types_whole": [
+     "DNae002",
+     "DNb01",
+     "DNbe005",
+     "DNbe006",
+     "DNbe007",
+     "DNg100",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg90",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge040",
+     "DNge043",
+     "DNge046",
+     "DNge053",
+     "DNge107",
+     "DNge138",
+     "DNp102",
+     "DNpe016",
+     "DNpe019",
+     "DNpe027"
+    ],
+    "types_any": [
+     "DNa02",
+     "DNae002",
+     "DNae003",
+     "DNb01",
+     "DNb05",
+     "DNb08",
+     "DNbe005",
+     "DNbe006",
+     "DNbe007",
+     "DNg100",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg43",
+     "DNg46",
+     "DNg49",
+     "DNg90",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge040",
+     "DNge043",
+     "DNge046",
+     "DNge053",
+     "DNge058",
+     "DNge088",
+     "DNge101",
+     "DNge107",
+     "DNge138",
+     "DNp102",
+     "DNp22",
+     "DNp51",
+     "DNp68",
+     "DNpe004",
+     "DNpe013",
+     "DNpe014",
+     "DNpe016",
+     "DNpe019",
+     "DNpe027"
+    ]
+   },
+   "row": "32a",
+   "grade": "C; direct",
+   "counted": true
+  },
+  {
+   "driver": "PFL3",
+   "target": "DNa03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 24,
+   "members": 2,
+   "onto_members": [
+    244.0,
+    208.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 53,
+    "output_types_at_162": [
+     "DNa02",
+     "DNa03",
+     "DNb01",
+     "DNpe016"
+    ],
+    "alone": false
+   },
+   "rank": 5,
+   "partner_types": 306,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 1,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 5
+   },
+   "volley": {
+    "other_neurons": 61,
+    "types_whole": [
+     "DNae002",
+     "DNb01",
+     "DNg97",
+     "DNge053",
+     "DNpe016"
+    ],
+    "types_any": [
+     "DNae002",
+     "DNb01",
+     "DNbe006",
+     "DNg97",
+     "DNge053",
+     "DNp102",
+     "DNpe016"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     346,
+     335,
+     341
+    ],
+    "types_whole": [
+     "DNae002",
+     "DNb01",
+     "DNbe005",
+     "DNbe006",
+     "DNbe007",
+     "DNg100",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg90",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge040",
+     "DNge043",
+     "DNge046",
+     "DNge053",
+     "DNge107",
+     "DNge138",
+     "DNp102",
+     "DNpe016",
+     "DNpe019",
+     "DNpe027"
+    ],
+    "types_any": [
+     "DNa02",
+     "DNae002",
+     "DNae003",
+     "DNb01",
+     "DNb05",
+     "DNb08",
+     "DNbe005",
+     "DNbe006",
+     "DNbe007",
+     "DNg100",
+     "DNg109",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg31",
+     "DNg43",
+     "DNg46",
+     "DNg49",
+     "DNg90",
+     "DNg96",
+     "DNg97",
+     "DNg98",
+     "DNge018",
+     "DNge040",
+     "DNge043",
+     "DNge046",
+     "DNge053",
+     "DNge058",
+     "DNge088",
+     "DNge101",
+     "DNge107",
+     "DNge138",
+     "DNp102",
+     "DNp22",
+     "DNp51",
+     "DNp68",
+     "DNpe004",
+     "DNpe013",
+     "DNpe014",
+     "DNpe016",
+     "DNpe019",
+     "DNpe027"
+    ]
+   },
+   "row": "32b",
+   "grade": "C; direct",
+   "counted": true
+  },
+  {
+   "driver": "PFL2",
+   "target": "DNa03",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 12,
+   "members": 2,
+   "onto_members": [
+    661.0,
+    599.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": true,
+    "trains_reach": true,
+    "other_neurons_at_162": 11,
+    "output_types_at_162": [
+     "DNa03"
+    ],
+    "alone": false
+   },
+   "rank": 1,
+   "partner_types": 306,
+   "address": {
+    "part": "development",
+    "exists": true,
+    "units": 1,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 5
+   },
+   "volley": {
+    "other_neurons": 43,
+    "types_whole": [
+     "DNa02",
+     "DNa03",
+     "DNa11",
+     "DNa15",
+     "DNa16",
+     "DNp18"
+    ],
+    "types_any": [
+     "CB0706",
+     "DNa02",
+     "DNa03",
+     "DNa06",
+     "DNa11",
+     "DNa15",
+     "DNa16",
+     "DNb09",
+     "DNg04",
+     "DNge006",
+     "DNge033",
+     "DNp18"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     155,
+     142,
+     156
+    ],
+    "types_whole": [
+     "CB0706",
+     "CB0901",
+     "DNa02",
+     "DNa03",
+     "DNa06",
+     "DNa11",
+     "DNa13",
+     "DNa15",
+     "DNa16",
+     "DNb09",
+     "DNg04",
+     "DNg82",
+     "DNge033",
+     "DNp18",
+     "DNpe017",
+     "DNpe023"
+    ],
+    "types_any": [
+     "CB0705",
+     "CB0706",
+     "CB0838",
+     "CB0901",
+     "CB0913",
+     "CB0916",
+     "CB0918",
+     "DNa02",
+     "DNa03",
+     "DNa06",
+     "DNa11",
+     "DNa13",
+     "DNa15",
+     "DNa16",
+     "DNb09",
+     "DNbe001",
+     "DNg04",
+     "DNg82",
+     "DNg89",
+     "DNge006",
+     "DNge033",
+     "DNge050",
+     "DNp18",
+     "DNp31",
+     "DNpe017",
+     "DNpe023",
+     "MDN"
+    ]
+   },
+   "row": "33",
+   "grade": "C; direct",
+   "counted": true
+  },
+  {
+   "driver": "LAL013",
+   "target": "DNa11",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 2,
+   "members": 2,
+   "onto_members": [
+    102.0,
+    100.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": true,
+    "other_neurons_at_162": 0,
+    "output_types_at_162": [],
+    "alone": false
+   },
+   "rank": 6,
+   "partner_types": 329,
+   "address": {
+    "part": "testA",
+    "exists": true,
+    "units": 1,
+    "in_fewest": false,
+    "one_with_driver": true
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 1,
+    "one_with": 6
+   },
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [],
+    "types_any": []
+   },
+   "trains": {
+    "other_neurons": [
+     147,
+     132,
+     130
+    ],
+    "types_whole": [
+     "CB0706",
+     "CB0901",
+     "DNa02",
+     "DNa06",
+     "DNa11",
+     "DNa15",
+     "DNae001",
+     "DNb02",
+     "DNg75",
+     "DNge033",
+     "DNge043",
+     "DNp102",
+     "DNpe004"
+    ],
+    "types_any": [
+     "CB0706",
+     "CB0901",
+     "CB0916",
+     "CB0918",
+     "DNa02",
+     "DNa06",
+     "DNa11",
+     "DNa15",
+     "DNae001",
+     "DNb02",
+     "DNb06",
+     "DNg49",
+     "DNg75",
+     "DNge006",
+     "DNge007",
+     "DNge033",
+     "DNge043",
+     "DNge070",
+     "DNge107",
+     "DNp102",
+     "DNp22",
+     "DNpe004",
+     "DNpe013",
+     "DNpe014"
+    ]
+   },
+   "row": "35",
+   "grade": "not gradable",
+   "counted": true
+  },
+  {
+   "driver": "LC10a+LC10b+LC10c-1+LC10c-2+LC10d+LC10e+LC10f",
+   "target": "DNp09",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 816,
+   "members": 2,
+   "onto_members": [
+    0.0,
+    0.0
+   ],
+   "eligible": false,
+   "driver_sensory": 0,
+   "row": "12",
+   "grade": "A neg: no response in the fly",
+   "counted": true
+  },
+  {
+   "driver": "oviIN",
+   "target": "oviDNb",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 2,
+   "members": 2,
+   "onto_members": [
+    -6.0,
+    -7.0
+   ],
+   "eligible": false,
+   "driver_sensory": 0,
+   "row": "37",
+   "grade": "A, inhibitory in the fly",
+   "counted": true
+  },
+  {
+   "driver": "pC1a+pC1b+pC1c+pC1d+pC1e",
+   "target": "oviDNb",
+   "scope": true,
+   "why": "",
+   "driver_neurons": 10,
+   "members": 2,
+   "onto_members": [
+    2.0,
+    1.0
+   ],
+   "eligible": true,
+   "driver_sensory": 0,
+   "sums": {
+    "volley_reaches": false,
+    "trains_reach": false,
+    "other_neurons_at_162": 12,
+    "output_types_at_162": [
+     "DNp37"
+    ],
+    "alone": false
+   },
+   "rank": 13,
+   "partner_types": 48,
+   "address": {
+    "part": "testB",
+    "exists": false,
+    "units": null,
+    "in_fewest": false,
+    "one_with_driver": false
+   },
+   "beside": {
+    "types": 10,
+    "in_fewest": 0,
+    "one_with": 0
+   },
+   "volley": {
+    "other_neurons": 13,
+    "types_whole": [
+     "DNp37"
+    ],
+    "types_any": [
+     "DNp37"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     365,
+     367,
+     387
+    ],
+    "types_whole": [
+     "DNa01",
+     "DNa02",
+     "DNa06",
+     "DNa11",
+     "DNa16",
+     "DNbe001",
+     "DNbe006",
+     "DNg100",
+     "DNg105",
+     "DNg111",
+     "DNg16",
+     "DNg52",
+     "DNg70",
+     "DNg75",
+     "DNge033",
+     "DNge037",
+     "DNge046",
+     "DNge079",
+     "DNp37",
+     "DNp60",
+     "DNp68",
+     "DNpe016"
+    ],
+    "types_any": [
+     "CB0706",
+     "CB0901",
+     "CB0918",
+     "DNa01",
+     "DNa02",
+     "DNa06",
+     "DNa10",
+     "DNa11",
+     "DNa16",
+     "DNae002",
+     "DNb01",
+     "DNb08",
+     "DNbe001",
+     "DNbe006",
+     "DNg100",
+     "DNg105",
+     "DNg111",
+     "DNg13",
+     "DNg16",
+     "DNg34",
+     "DNg39",
+     "DNg43",
+     "DNg52",
+     "DNg70",
+     "DNg75",
+     "DNg88",
+     "DNge006",
+     "DNge007",
+     "DNge018",
+     "DNge033",
+     "DNge037",
+     "DNge043",
+     "DNge046",
+     "DNge079",
+     "DNge138",
+     "DNp18",
+     "DNp19",
+     "DNp37",
+     "DNp54",
+     "DNp60",
+     "DNp62",
+     "DNp68",
+     "DNp73",
+     "DNpe005",
+     "DNpe016",
+     "DNpe053"
+    ]
+   },
+   "row": "38",
+   "grade": "A, inhibitory in the fly; likely indirect",
+   "counted": true
+  },
+  {
+   "driver": "VES041",
+   "target": "DNa15",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 2,
+   "members": 2,
+   "onto_members": [
+    -19.0,
+    -32.0
+   ],
+   "eligible": false,
+   "driver_sensory": 0,
+   "row": "47a",
+   "grade": "C, opposite sign",
+   "counted": true
+  },
+  {
+   "driver": "VES041",
+   "target": "DNb01",
+   "scope": false,
+   "why": "the driver has no exciting synapse onto a member of the target",
+   "driver_neurons": 2,
+   "members": 2,
+   "onto_members": [
+    -20.0,
+    -29.0
+   ],
+   "eligible": false,
+   "driver_sensory": 0,
+   "row": "47b",
+   "grade": "C, opposite sign",
+   "counted": true
+  }
+ ],
+ "recruiters": [
+  {
+   "type": "DNp09",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNp09"
+    ],
+    "types_any": [
+     "DNp09"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     24,
+     25,
+     34
+    ],
+    "types_whole": [
+     "DNa11",
+     "DNg97",
+     "DNp09"
+    ],
+    "types_any": [
+     "CB0705",
+     "CB0706",
+     "CB0901",
+     "DNa02",
+     "DNa06",
+     "DNa11",
+     "DNb02",
+     "DNg75",
+     "DNg97",
+     "DNge006",
+     "DNge033",
+     "DNge136",
+     "DNp09"
+    ]
+   },
+   "row": "B1",
+   "reported": "recruits (measured, strongest)"
+  },
+  {
+   "type": "MDN",
+   "scope": true,
+   "members": 4,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "MDN"
+    ],
+    "types_any": [
+     "MDN"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     12,
+     12,
+     12
+    ],
+    "types_whole": [
+     "DNg64",
+     "DNg88",
+     "DNge124",
+     "MDN"
+    ],
+    "types_any": [
+     "DNa13",
+     "DNg64",
+     "DNg88",
+     "DNge046",
+     "DNge124",
+     "MDN"
+    ]
+   },
+   "row": "B3",
+   "reported": "recruits (measured, weakest)"
+  },
+  {
+   "type": "DNp42",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNp42"
+    ],
+    "types_any": [
+     "DNp42"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     37,
+     36,
+     40
+    ],
+    "types_whole": [
+     "DNg105",
+     "DNg108",
+     "DNg35",
+     "DNg74_a",
+     "DNge063",
+     "DNge133",
+     "DNge147",
+     "DNp42"
+    ],
+    "types_any": [
+     "DNd03",
+     "DNg105",
+     "DNg108",
+     "DNg35",
+     "DNg74_a",
+     "DNg81",
+     "DNge063",
+     "DNge133",
+     "DNge139",
+     "DNge147",
+     "DNp06",
+     "DNp35",
+     "DNp42"
+    ]
+   },
+   "row": "B4a",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "type": "DNa01",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNa01"
+    ],
+    "types_any": [
+     "DNa01"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     0,
+     0,
+     0
+    ],
+    "types_whole": [
+     "DNa01"
+    ],
+    "types_any": [
+     "DNa01"
+    ]
+   },
+   "row": "B4b",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "type": "DNb02",
+   "scope": true,
+   "members": 4,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNb02"
+    ],
+    "types_any": [
+     "DNb02"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     0,
+     0,
+     0
+    ],
+    "types_whole": [
+     "DNb02"
+    ],
+    "types_any": [
+     "DNb02"
+    ]
+   },
+   "row": "B4c",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "type": "DNa02",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNa02"
+    ],
+    "types_any": [
+     "DNa02"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     6,
+     6,
+     6
+    ],
+    "types_whole": [
+     "DNa02"
+    ],
+    "types_any": [
+     "DNa02",
+     "DNa16",
+     "DNge026"
+    ]
+   },
+   "row": "B4d",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "type": "oviDNb",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "oviDNb"
+    ],
+    "types_any": [
+     "oviDNb"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     1,
+     1,
+     1
+    ],
+    "types_whole": [
+     "oviDNb"
+    ],
+    "types_any": [
+     "oviDNb"
+    ]
+   },
+   "row": "B5a",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "type": "DNg11",
+   "scope": true,
+   "members": 6,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNg11"
+    ],
+    "types_any": [
+     "DNg11"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     0,
+     0,
+     0
+    ],
+    "types_whole": [
+     "DNg11"
+    ],
+    "types_any": [
+     "DNg11"
+    ]
+   },
+   "row": "B5b",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "type": "DNg14",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNg14"
+    ],
+    "types_any": [
+     "DNg14"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     0,
+     0,
+     0
+    ],
+    "types_whole": [
+     "DNg14"
+    ],
+    "types_any": [
+     "DNg14"
+    ]
+   },
+   "row": "B5c",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "type": "DNp01",
+   "scope": true,
+   "members": 2,
+   "volley": {
+    "other_neurons": 0,
+    "types_whole": [
+     "DNp01"
+    ],
+    "types_any": [
+     "DNp01"
+    ]
+   },
+   "trains": {
+    "other_neurons": [
+     6,
+     6,
+     7
+    ],
+    "types_whole": [
+     "DNg40",
+     "DNp01",
+     "DNp70"
+    ],
+    "types_any": [
+     "DNg40",
+     "DNp01",
+     "DNp103",
+     "DNp70",
+     "DNpe042"
+    ]
+   },
+   "row": "B6",
+   "reported": "not needed (cited)"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+154 sets (136 at one rate, 18 with a choice of rates), in decimal arithmetic of 50 digits; T = 161.6277169204015078; top and trough of a train with a gap of 66 steps: 4.8967519380, 4.6421180977 (46 spikes), 4.6417421976 (30 spikes)
+every condition of K7 holds for 154 of 154: without an inhibiting neuron 128 of 128, with one 26 of 26
+   c1: fails for 0
+   c2: fails for 0
+   c3a: fails for 0
+   c3b: fails for 0
+   c4: fails for 0
+   c5: fails for 0
+   over the sets that hold (least, quartiles, most): spikes of the trains before the output is surely over a threshold [9.0, 11.0, 12.0, 12.0, 13.0]; its reading with the trains as run [1.0201, 1.034, 1.034, 1.0627, 1.1201] thresholds; its drive [1.0826, 1.0907, 1.0907, 1.121, 1.1907]; the bound on what it sends [1.2088, 1.2242, 1.2242, 1.2841, 1.4445] peaks
+   largest load on another neuron [0.3333, 0.8676, 0.9392, 0.9695, 0.9798] thresholds; on a kicked neuron, with no credit for inhibition [0.0, 0.0, 0.0, 0.0303, 0.1515]; the most inhibition a kicked neuron can get [0.0, 0.0, 0.0, 0.0, 0.8786] thresholds (a kick fails under 8.821); what is left after a shield ends [0.0, 0.0, 0.0, 0.0, 0.0012]
+   outputs with a synapse onto themselves 0; outputs that inhibit 41; sets in which a kicked neuron has a synapse onto itself 0; neurons whose exciting load alone is a threshold or more and that the shield holds, per set with a shield: [0.0, 0.0, 0.0, 0.0, 12.0]
+6 s

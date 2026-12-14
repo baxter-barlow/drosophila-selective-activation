@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# public inputs: download them into these folders (see README.md)
+data/shiu-model
+data/flywire-annotations
+data/flywire-skeletons
+data/other-connectomes
+# large derived files, rebuilt by the scripts named in README.md
+data/fly-runs/demo-2026-12-10/
+data/cache/

@@ -1,0 +1,4 @@
+output 15291, gap of 23 steps (stored L2 lead 1.71237): found with steady shields; programme's lead 1.7122 with every other neuron of the brain held at T(1 - 1e-06); 1755 kicks on 15 sensory neurons, 7 shields; (a) kicks of the class: True; (b) free run: first spike that is not a kick's own at step 2260, [15291]; (c) muted run: at step 2260, [15291]; VERIFIED: True
+output 90142, gap of 23 steps (stored L2 lead 1.18972): found with steady shields; programme's lead 1.1897 with every other neuron of the brain held at T(1 - 1e-06); 3785 kicks on 28 sensory neurons, 24 shields; (a) kicks of the class: True; (b) free run: first spike that is not a kick's own at step 3326, [90142]; (c) muted run: at step 3326, [90142]; VERIFIED: True
+output 90142, 150 a second: no stimulus found with steady shields (last programme's lead 0.9283)
+seconds 1

@@ -1,0 +1,27 @@
+scored at 2026-12-09 19:49:20: python -I notes/control-polytope-2026-12-09/runs.py score
+
+under the marks: 1027 targets
+   'alone' volleys: the run is one spike of the target at the step told and nothing else: 569 of 569
+   'first step' volleys: the target spikes at the step told and no other neuron outside the set at or before 18 steps after it: 111 of 111
+   robust arm (slack of 8 or more, no inhibiting sensory neuron in the set): the target spikes and nothing else does: 259 of 259; the target spikes at all: 259
+   challenge volleys: 1505; neurons that the sums say must cross within 1.8 ms of the first crossing: 14256, spiking at the step told: 14256; runs in which all of them do: 1505
+   challenge volleys in which the sums say a neuron other than the target must spike: 1505; another neuron does spike there: 1505; over all challenge runs, the target spikes in 1122 and is the only neuron outside the set to spike in 0
+
+beside the marks, outputs: 114 targets
+   'alone' volleys: the run is one spike of the target at the step told and nothing else: 72 of 72
+   'first step' volleys: the target spikes at the step told and no other neuron outside the set at or before 18 steps after it: 5 of 5
+   robust arm (slack of 8 or more, no inhibiting sensory neuron in the set): the target spikes and nothing else does: 19 of 19; the target spikes at all: 19
+   challenge volleys: 180; neurons that the sums say must cross within 1.8 ms of the first crossing: 2176, spiking at the step told: 2176; runs in which all of them do: 180
+   challenge volleys in which the sums say a neuron other than the target must spike: 180; another neuron does spike there: 180; over all challenge runs, the target spikes in 139 and is the only neuron outside the set to spike in 0
+
+beside the marks, the design line's pilot neurons: 41 targets
+   'alone' volleys: the run is one spike of the target at the step told and nothing else: 26 of 26
+   'first step' volleys: the target spikes at the step told and no other neuron outside the set at or before 18 steps after it: 7 of 7
+   robust arm (slack of 8 or more, no inhibiting sensory neuron in the set): the target spikes and nothing else does: 3 of 3; the target spikes at all: 3
+   challenge volleys: 30; neurons that the sums say must cross within 1.8 ms of the first crossing: 143, spiking at the step told: 143; runs in which all of them do: 30
+   challenge volleys in which the sums say a neuron other than the target must spike: 30; another neuron does spike there: 30; over all challenge runs, the target spikes in 19 and is the only neuron outside the set to spike in 0
+
+mark 94  'alone' volleys, the whole run told: 569 of 569 (mark: all): PASS
+mark 95  'first step' volleys: 111 of 111 (mark: all): PASS
+mark 96  robust arm: 259 of 259 (1.000; pass at 0.95 or more, caution at 0.85 or more): PASS
+mark 97  the certificates' challenge volleys: runs in which every neuron that must spike does, at the step told: 1505 of 1505 (mark: all): PASS

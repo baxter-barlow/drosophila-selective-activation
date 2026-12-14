@@ -1,0 +1,94 @@
+FlyWire, one stroke of the antennal bristles (stroke-F-touch.json)
+  outputs that a pulse on half of a class or less can fire: 19 of 105 read
+  10-30 ms after the stroke began: median output x1.94; harder by a tenth 15, easier by a tenth 2
+  named types, geometric mean x2.75: DNg29 4.09, DNg24 3.93, DNp01 2.04, DNpe017 2.76, DNp73 2.56, DNp12 1.89
+  median output by lag: 0 ms 1.17, 10 ms 1.58, 20 ms 1.84, 30 ms 2.15, 50 ms 1.58, 80 ms 1.17, 150 ms 1.00
+  the stroke by itself fires 2 of the 105 outputs; it lights 274 neurons in the mean draw
+  the two cells ['CB1231b_L', 'CB1231b_R'] fire [3.0, 2.1] spikes a stroke
+  share of the rise removed by silencing: the two cells 0.22; the two inhibitors that bring most inhibition to the outputs during the stroke ['CB3876_C', 'CB0517_L'] 0.03; four random pairs of inhibitors that the stroke fires, at most 0.01; the whole family 0.50; as many strongest others 0.44
+  rank correlation of the measured factors with the forecast from the stroke alone at 10, 20, 30 ms: 0.97, 0.87, 0.70
+  the same stroke on 24 other sets of sensory neurons of the same size:
+     labelBM_Vib                  named types x2.11, median output x1.05, neurons lit 366
+     labelBM_Taste                named types x1.57, median output x1.00, neurons lit 212
+     labelSA_DLV                  named types x1.40, median output x1.00, neurons lit 33
+     labelBM_vOcci_vPoOr          named types x1.39, median output x1.00, neurons lit 131
+     labelBM_MaPa                 named types x1.30, median output x1.00, neurons lit 85
+     labelSA_DMT_ADMN_11          named types x1.13, median output x1.17, neurons lit 23
+     labelBM_InOm                 named types x1.01, median output x1.00, neurons lit 49
+     labelLB3c                    named types x1.01, median output x1.00, neurons lit 315
+     labelLgAG1                   named types x1.01, median output x1.00, neurons lit 70
+     labelENS3                    named types x1.00, median output x1.00, neurons lit 75
+     labelLB1e                    named types x1.00, median output x1.00, neurons lit 39
+     labelLB3a                    named types x1.00, median output x1.00, neurons lit 74
+     labelLB3b                    named types x1.00, median output x1.00, neurons lit 141
+     labelLB3d                    named types x1.00, median output x1.00, neurons lit 242
+     labelSA_DMT_DMetaN_12        named types x1.00, median output x1.00, neurons lit 42
+     labelTPMN1                   named types x1.00, median output x1.00, neurons lit 206
+     labelaPhM1                   named types x1.00, median output x1.00, neurons lit 93
+     labelclaw_tpGRN              named types x1.00, median output x1.00, neurons lit 110
+     other2                       named types x0.72, median output x0.34, neurons lit 8660
+     other0                       named types x0.62, median output x0.33, neurons lit 8679
+     other4                       named types x0.61, median output x0.25, neurons lit 8673
+     other1                       named types x0.59, median output x0.44, neurons lit 8658
+     other3                       named types x0.59, median output x0.34, neurons lit 8678
+     other5                       named types x0.58, median output x0.42, neurons lit 8638
+  largest median output among the 24: x1.17; named types above 1.5 only for: ['labelBM_Taste', 'labelBM_Vib']; largest among the 19 that are not bristles: x1.40
+
+FlyWire, the two cells firing at 100 Hz (two-every-F.json)
+  outputs that can fire first at trains of at most 150 Hz: 194; fed mostly by Johnston's organ: 71; others 123
+  closed while the two cells fire: 5 of the 71 (['DNp19_L', 'DNp55_R', 'DNg106_R', 'DNg106_R', 'DNpe017_L']), 0 of the others; proved in exact fractions 5
+  40 matched pairs of other inhibitors: outputs of the organ closed, mean 0.45, at most 3, as many as the two in 0; other outputs closed, mean 1.38, at most 4
+  from the log: proved: DNp55_R 1.10 -> 0.87, DNg106_R 1.27 -> 0.92, DNpe017_L 1.13 -> 0.95, DNg106_R 1.32 -> 0.95, DNp19_L 1.32 -> 0.99
+  named leads (rest -> with the two): [('DNg29_R', 9.66, 4.41), ('DNg106_R', 1.13, 1.16), ('DNp02_R', 1.37, 1.62), ('DNg106_L', 1.48, 1.2), ('DNp12_L', 2.2, 2.36), ('DNg29_L', 7.82, 3.24), ('DNp01_L', 1.18, 1.0), ('DNg106_R', 1.32, 0.95), ('DNg24_L', 1.9, 1.07), ('DNg106_R', 1.34, 1.21), ('DNp12_R', 2.64, 2.92), ('DNg106_R', 1.27, 0.92), ('DNp73_R', 4.63, 2.89), ('DNpe017_L', 1.13, 0.95), ('DNg106_L', 1.48, 1.06), ('DNpe017_R', 1.64, 
+
+FlyWire, trial and error (need-F.json and need-method-F.log)
+  closed outputs ['DNp19_L', 'DNp55_R', 'DNg106_R', 'DNg106_R', 'DNpe017_L']; random patterns out of 100,000 that make the output lead at rest: [16, 0, 0, 0, 0]; none for 4 of 5
+     DNp19_L: designed pattern fires it first in 10 of 10 simulations at rest, 0 of 10 with the two cells
+     DNp55_R: designed pattern fires it first in 10 of 10 simulations at rest, 0 of 10 with the two cells
+     DNg106_R: designed pattern fires it first in 10 of 10 simulations at rest, 0 of 10 with the two cells
+     DNg106_R: designed pattern fires it first in 10 of 10 simulations at rest, 0 of 10 with the two cells
+     DNpe017_L: designed pattern fires it first in 10 of 10 simulations at rest, 0 of 10 with the two cells
+
+train with spikes 66 steps apart: activity between 4.6421 and 4.8968 in the steady state
+
+train with spikes 100 steps apart: activity between 2.9314 and 3.3042 in the steady state
+  started at step 0: least activity from step 1000 on 2.9093930492; steady trough 2.9313766422; relative shortfall 7.50e-03
+  started at step 0: least activity from step 2000 on 2.9312285179; steady trough 2.9313766422; relative shortfall 5.05e-05
+  started at step 0: least activity from step 3000 on 2.9313756442; steady trough 2.9313766422; relative shortfall 3.40e-07
+
+M at the corrected weight (recheck-stroke-M.log):
+   M as Mv@0.527: factor 0.527, threshold 307 synapses, signs turned by the vote 1035
+   M: 29 outputs that a pulse on half of a class or less can fire; the two cells ['SAD111_L', 'SAD112_c_L'] give [3.0, 1.3] spikes a stroke
+   ST1 the middle output needs 1.58 times the receptors: pass  (harder by a tenth 20, easier 6)
+   ST2 the named types, 2.79 times: pass  {'DNg29': 4.31, 'DNp01': 4.61, 'DNpe017': 2.77, 'DNp73': 1.93, 'DNp12': 1.6}
+   ST4 silencing the two cells takes 0.25 of the rise over 20 outputs; the two strongest others 0.25, random pairs at most 0.00: FAIL  (the whole family 0.47, as many strongest others 0.53)
+   M: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' FALLS
+
+B at the corrected weight (recheck-stroke-B.log):
+   B as Bv@1.25: factor 1.25, threshold 129 synapses, signs turned by the vote 14584
+   B: 33 outputs that a pulse on half of a class or less can fire; the two cells ['CB1231_L', 'CB1231_L'] give [1.0, 0.4] spikes a stroke
+   ST1 the middle output needs 1.00 times the receptors: FAIL  (harder by a tenth 12, easier 6)
+   ST2 the named types, 1.45 times: caution  {'DNg29': 2.23, 'DNg24': 1.79, 'DNp01': 1.17, 'DNpe017': 1.07, 'DNp73': 1.54, 'DNp12': 1.2}
+   ST4 silencing the two cells takes 0.56 of the rise over 12 outputs; the two strongest others 0.11, random pairs at most 0.03: pass  (the whole family 0.55, as many strongest others 0.28)
+   B: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' STANDS
+
+M at the earlier weight, criteria fixed beforehand (stroke-marks-M.log):
+   ST1 the middle output needs 1.23 times the receptors: caution  (harder by a tenth 10, easier 3)
+   ST2 the named types, 1.79 times: pass  {'DNg29': 2.29, 'DNp01': 1.94, 'DNpe017': 1.23, 'DNp73': 1.89}
+   ST4 silencing the two cells takes 0.45 of the rise over 10 outputs; the two strongest others 0.02, random pairs at most 0.01: pass  (the whole family 0.71, as many strongest others 0.27)
+   M: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' STANDS
+
+B at the earlier weight, criteria fixed beforehand (stroke-marks-B.log):
+   ST1 the middle output needs 1.00 times the receptors: FAIL  (harder by a tenth 8, easier 3)
+   ST2 the named types, 1.28 times: caution  {'DNg29': 1.75, 'DNg24': 1.54, 'DNp01': 1.08, 'DNpe017': 1.0, 'DNp73': 1.46, 'DNp12': 1.04}
+   ST4 silencing the two cells takes 0.77 of the rise over 8 outputs; the two strongest others 0.13, random pairs at most 0.00: pass  (the whole family 0.77, as many strongest others 0.25)
+   B: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' STANDS
+
+F: of the family's 19 cells the two with most touch synapses: [('CB1231b_L', '720575940627454730', 161, 95.0), ('CB1231b_R', '720575940638149865', 126, 81.7)]; the next [('CB1231b_L', 90), ('CB1231b_L', 46)]
+      720575940627454730: of 2306 inhibiting synapses 1529 on the 597 neurons that the organ feeds, 45 on the organ's axons
+      720575940638149865: of 2166 inhibiting synapses 1535 on the 597 neurons that the organ feeds, 55 on the organ's axons
+      the other 17: of 33660, 17802 and 9810
+
+lower bound of a train's activity after M spikes 100 steps apart: M=10: 2.8951318, M=20: 2.9311324, M=25: 2.9313566, M=28: 2.9313722, M=29: 2.9313739, M=30: 2.9313750, M=40: 2.9313766
+steady trough 2.9313766; value used by the stored certificates 2.9313737; Y(100) = 3.304242
+the stored certificates prove Corollary cor:held for M >= 29, i.e. trains begun at least 280 ms before the first sensory spike

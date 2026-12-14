@@ -1,0 +1,39 @@
+05:24:32
+T = 161.627717; outputs 1409; with an exciting sensory synapse 747; weak programme above 0: 383; ceiling above 0 (a strict lead exists): 370; strict programme between 0.5 and 0.999 of the weak one: 0 []
+XW1, XW2: the ceiling against the fork's stored lead, class by class
+   one spike              box    1.000  T/Y  161.628   stored lead over 1:   79   ceiling over T/Y:   79   disagree: 0   ties set aside: 0 []
+   150 a second           box    4.897  T/Y   33.007   stored lead over 1:  194   ceiling over T/Y:  194   disagree: 0   ties set aside: 0 []
+   gap of 23 steps        box   13.834  T/Y   11.683   stored lead over 1:  273   ceiling over T/Y:  273   disagree: 0   ties set aside: 0 []
+   a spike at every step  box  317.480  T/Y    0.509   stored lead over 1:  366   ceiling over T/Y:  366   disagree: 0   ties set aside: 11 [2007, 8924, 30144, 54604, 72218, 77487]
+   no bound                                            stored lead over 1:  370   ceiling over 0:    370   disagree: 0
+   XW1: disagreements among 5636 pairs: 0 (ties set aside: 11)
+XW3: 370 ceilings; from below (the programme's z against every judged neuron): largest excess of another neuron over the target 4.55e-13 synapses, value against the programme's 3.98e-16; from above (the dual form over every sensory neuron): largest relative gap between the two bounds 2.64e-13; within 1e-6: 370 of 370
+   neurons in the mixture of the dual form, quartiles: [2.0, 4.0, 6.0]; none (the ceiling is the whole supply): 43
+XW4: two boxes nobody had computed
+   box  2.0  T/Y   80.814   predicted from the ceilings:  131   the programme of L2:  131   disagree: 0   ties set aside: 0
+   box  8.0  T/Y   20.203   predicted from the ceilings:  230   the programme of L2:  230   disagree: 0   ties set aside: 0
+XW5: partners, 1409 outputs: stored F(161) at 162 or more: 837; of those with a ceiling under 162: 0; ceiling under 161: 571, of those with stored F(161) at 161 or more: 0; largest excess of another neuron over the target in the programme's z: 8.98e-12
+   partners: ceiling over T: 838 of 1409; a strict lead exists for 1159; weak programme above 0 but no strict lead: 0
+curves (development): outputs of 1,409 whose ceiling lies over tau; in brackets, whose whole supply does
+   tau       senses            partners
+      1.00    358 ( 662)     1159 (1404)
+      2.00    343 ( 610)     1153 (1402)
+      3.00    334 ( 579)     1150 (1396)
+      5.00    318 ( 528)     1140 (1390)
+      8.00    292 ( 486)     1126 (1379)
+     11.70    273 ( 455)     1115 (1366)
+     16.00    245 ( 405)     1104 (1339)
+     23.00    220 ( 365)     1075 (1308)
+     33.00    194 ( 316)     1048 (1259)
+     50.00    163 ( 256)     1013 (1213)
+     80.00    132 ( 197)      963 (1128)
+    120.00    104 ( 149)      889 (1035)
+    161.63     79 ( 114)      838 ( 947)
+    240.00     61 (  78)      764 ( 836)
+    320.00     47 (  64)      706 ( 777)
+    480.00     26 (  42)      591 ( 651)
+    640.00     23 (  33)      474 ( 526)
+   1000.00     16 (  20)      339 ( 366)
+   2000.00     10 (  10)      155 ( 170)
+   senses: ceiling over 0 for 370; ceiling as a share of the supply, quartiles [0.359, 0.632, 0.929]; ceilings, quartiles [10.8, 39.4, 132.8], largest 3590.0
+   partners: ceiling over 0 for 1159; ceiling as a share of the supply, quartiles [0.679, 0.892, 0.985]; ceilings, quartiles [135.6, 494.3, 1169.2], largest 8987.8

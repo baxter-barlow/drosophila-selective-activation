@@ -1,0 +1,9 @@
+B as Bv@1.25: factor 1.25, threshold 129 synapses, signs turned by the vote 14584
+B [touch] 80 s: the stroke fires 217 neurons in the mean draw set, 3 of 120 outputs; the two cells give [1.  0.4] spikes; strongest others ['CB0443_L', 'LHAD1g1_L']
+B: 33 outputs that a pulse on half of a class or less can fire; the two cells ['CB1231_L', 'CB1231_L'] give [1.0, 0.4] spikes a stroke
+   ST1 the middle output needs 1.00 times the receptors: FAIL  (harder by a tenth 12, easier 6)
+   ST2 the named types, 1.45 times: caution  {'DNg29': 2.23, 'DNg24': 1.79, 'DNp01': 1.17, 'DNpe017': 1.07, 'DNp73': 1.54, 'DNp12': 1.2}
+   ST3 rank of touch among 0 other senses that are not bristles, by the named types: 1: not readable  (the next []; other bristles [])
+   ST4 silencing the two cells takes 0.56 of the rise over 12 outputs; the two strongest others 0.11, random pairs at most 0.03: pass  (the whole family 0.55, as many strongest others 0.28)
+   not marked: the middle output at each lag {0: 1.0, 10: 1.0, 20: 1.0, 30: 1.0, 50: 1.0, 80: 1.0, 150: 1.0}
+B: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' STANDS

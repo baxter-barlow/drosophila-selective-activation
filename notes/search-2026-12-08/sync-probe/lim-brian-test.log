@@ -1,0 +1,6 @@
+test: 40 stimuli of 1751, by lot; kinds {'all': 7, 'greedy': 6, 'timed': 12, 'programme': 5, 'random-timed': 4, 'random-trains': 5, 'random-fast': 1}; 96000 steps in all
+brian run begins 01:09:37
+test: 96000 steps, 9862 kicks; Brian2 578 s; spikes: Brian2 13042, the project's simulator 13042
+brian run ends 01:19:24
+test: spikes in Brian2 13042, in the project's simulator 13042; the same spikes at the same steps: True
+   windows 40; with a first neuron that is not sensory 38; the same first step and the same neurons at it in both simulators: 40

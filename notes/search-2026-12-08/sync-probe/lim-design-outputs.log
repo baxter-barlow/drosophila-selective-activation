@@ -1,0 +1,6 @@
+lim-design-outputs: 747 targets, 23 s
+   one spike             : a stimulus that makes it the first exists (lead over 1, every neuron held, no inhibiting carrier): 77; over 1 by a millionth: 77; by a tenth: 72
+   150 a second          : a stimulus that makes it the first exists (lead over 1, every neuron held, no inhibiting carrier): 189; over 1 by a millionth: 189; by a tenth: 172
+   gap of 23 steps       : a stimulus that makes it the first exists (lead over 1, every neuron held, no inhibiting carrier): 259; over 1 by a millionth: 259; by a tenth: 226
+   a spike at every step : a stimulus that makes it the first exists (lead over 1, every neuron held, no inhibiting carrier): 299; over 1 by a millionth: 299; by a tenth: 288
+   no bound              : a stimulus that makes it the first exists (lead over 1, every neuron held, no inhibiting carrier): 299; over 1 by a millionth: 299; by a tenth: 288

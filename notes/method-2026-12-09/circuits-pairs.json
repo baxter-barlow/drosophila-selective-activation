@@ -1,0 +1,355 @@
+{
+ "pairs": [
+  {
+   "row": "1",
+   "driver": "LC4",
+   "target": "DNp01",
+   "grade": "A; direct",
+   "group": "counted",
+   "note": ""
+  },
+  {
+   "row": "2",
+   "driver": "LPLC2",
+   "target": "DNp01",
+   "grade": "A; direct",
+   "group": "counted",
+   "note": ""
+  },
+  {
+   "row": "9",
+   "driver": "LC16",
+   "target": "MDN",
+   "grade": "A and B per abstract; indirect",
+   "group": "counted",
+   "note": ""
+  },
+  {
+   "row": "10",
+   "driver": "LC9",
+   "target": "DNp09",
+   "grade": "A; direct",
+   "group": "counted",
+   "note": ""
+  },
+  {
+   "row": "11",
+   "driver": "LC11",
+   "target": "DNp09",
+   "grade": "A, only with a sparse strong driver; indirect",
+   "group": "counted",
+   "note": "qualified grade"
+  },
+  {
+   "row": "16",
+   "driver": [
+    "JO-A1",
+    "JO-A2",
+    "JO-A3",
+    "JO-A4",
+    "JO-A5",
+    "JO-B1_a",
+    "JO-B1_b",
+    "JO-B1_c",
+    "JO-B2",
+    "JO-B3",
+    "JO-B4_a",
+    "JO-B4_b"
+   ],
+   "target": "DNp01",
+   "grade": "A; direct, electrical in the fly",
+   "group": "counted",
+   "note": "the list says 'Johnston's organ type AB neurons'; taken as the labels JO-A and JO-B with their numbers; the model has no electrical synapses"
+  },
+  {
+   "row": "42",
+   "driver": [
+    "pC1a",
+    "pC1b",
+    "pC1c",
+    "pC1d",
+    "pC1e"
+   ],
+   "target": "DNp09",
+   "grade": "A; mostly indirect; male brains",
+   "group": "counted",
+   "note": "the family pC1 as the model's five labels; the model's brain is female"
+  },
+  {
+   "row": "45",
+   "driver": [
+    "CL062_a",
+    "CL062_b"
+   ],
+   "target": "DNpe050",
+   "grade": "A and B; direct",
+   "group": "wider",
+   "note": "CL062 is split as CL062_a and CL062_b, which the rule as written (a letter or a number) does not cover"
+  },
+  {
+   "row": "46",
+   "driver": [
+    "CL062_a",
+    "CL062_b"
+   ],
+   "target": "DNp60",
+   "grade": "A and B; direct",
+   "group": "wider",
+   "note": "as row 45"
+  },
+  {
+   "row": "3",
+   "driver": "LC4",
+   "target": "DNp02",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "4",
+   "driver": "LC4",
+   "target": "DNp11",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "5",
+   "driver": "LC4",
+   "target": "DNp04",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "6",
+   "driver": "LPLC2",
+   "target": "DNp06",
+   "grade": "C or N",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "7a",
+   "driver": "LPLC1",
+   "target": "DNp03",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "7b",
+   "driver": "LPLC4",
+   "target": "DNp03",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "7c",
+   "driver": "LC4",
+   "target": "DNp03",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "7d",
+   "driver": "LC22",
+   "target": "DNp03",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "8",
+   "driver": "LPLC1",
+   "target": "DNp06",
+   "grade": "connection strong; link to slowing tested and negative",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "13",
+   "driver": [
+    "HSN",
+    "HSE"
+   ],
+   "target": "DNp15",
+   "grade": "N + C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "14a",
+   "driver": [
+    "VS4",
+    "VS5",
+    "VS6"
+   ],
+   "target": "DNp20",
+   "grade": "N + weak C",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "14b",
+   "driver": [
+    "VS2",
+    "VS3"
+   ],
+   "target": "DNp22",
+   "grade": "N + weak C",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "30",
+   "driver": [
+    "LHPV2g1"
+   ],
+   "target": "DNp06",
+   "grade": "C; indirect",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "32a",
+   "driver": "PFL3",
+   "target": "DNa02",
+   "grade": "C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "32b",
+   "driver": "PFL3",
+   "target": "DNa03",
+   "grade": "C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "33",
+   "driver": "PFL2",
+   "target": "DNa03",
+   "grade": "C; direct",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "35",
+   "driver": "LAL013",
+   "target": "DNa11",
+   "grade": "not gradable",
+   "group": "beside",
+   "note": ""
+  },
+  {
+   "row": "12",
+   "driver": [
+    "LC10a",
+    "LC10b",
+    "LC10c-1",
+    "LC10c-2",
+    "LC10d",
+    "LC10e",
+    "LC10f"
+   ],
+   "target": "DNp09",
+   "grade": "A neg: no response in the fly",
+   "group": "negative",
+   "note": ""
+  },
+  {
+   "row": "37",
+   "driver": "oviIN",
+   "target": "oviDNb",
+   "grade": "A, inhibitory in the fly",
+   "group": "negative",
+   "note": ""
+  },
+  {
+   "row": "38",
+   "driver": [
+    "pC1a",
+    "pC1b",
+    "pC1c",
+    "pC1d",
+    "pC1e"
+   ],
+   "target": "oviDNb",
+   "grade": "A, inhibitory in the fly; likely indirect",
+   "group": "negative",
+   "note": ""
+  },
+  {
+   "row": "47a",
+   "driver": "VES041",
+   "target": "DNa15",
+   "grade": "C, opposite sign",
+   "group": "negative",
+   "note": ""
+  },
+  {
+   "row": "47b",
+   "driver": "VES041",
+   "target": "DNb01",
+   "grade": "C, opposite sign",
+   "group": "negative",
+   "note": ""
+  }
+ ],
+ "recruiters": [
+  {
+   "row": "B1",
+   "type": "DNp09",
+   "reported": "recruits (measured, strongest)"
+  },
+  {
+   "row": "B3",
+   "type": "MDN",
+   "reported": "recruits (measured, weakest)"
+  },
+  {
+   "row": "B4a",
+   "type": "DNp42",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "row": "B4b",
+   "type": "DNa01",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "row": "B4c",
+   "type": "DNb02",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "row": "B4d",
+   "type": "DNa02",
+   "reported": "recruits (inferred needed)"
+  },
+  {
+   "row": "B5a",
+   "type": "oviDNb",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "row": "B5b",
+   "type": "DNg11",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "row": "B5c",
+   "type": "DNg14",
+   "reported": "not needed (inferred)"
+  },
+  {
+   "row": "B6",
+   "type": "DNp01",
+   "reported": "not needed (cited)"
+  }
+ ]
+}

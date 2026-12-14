@@ -1,0 +1,20 @@
+The marked test of marks-xa2.md, counts only (no cell type or output of the test half is named). Run once: python -I xa_robust.py run testA 4; then python -I xa_robust.py brian testA 20
+testA: 362 outputs; actuators: the output's exciting partners at most 2 synapses from the senses, outputs left out
+   exact (162 against 161): the relaxed programme has a solution for 205; a volley in whole neurons for 171 (0.472 of the outputs; 1.000 of the exact level's); plain run holds 171; neurons made to spike, quartiles [2.5, 4.0, 7.5]
+      jitter05: holds in all 3 draws for 168 of 171 (0.982); in some draw 171; of 513 runs 508 hold, and in 5 of the others the output is silent
+      jitter10: holds in all 3 draws for 136 of 171 (0.795); in some draw 156; of 513 runs 437 hold, and in 76 of the others the output is silent
+      delays: holds for 158 of 171 (0.924); the output silent in 13, other neurons spike in 0
+      holds in every arm (plain, all draws of both jitters, delays): 136 of 171; that is 0.376 of the 362 outputs
+   margin5 (170 against 153): the relaxed programme has a solution for 199; a volley in whole neurons for 157 (0.434 of the outputs; 0.918 of the exact level's); plain run holds 157; neurons made to spike, quartiles [3.0, 5.0, 8.0]
+      jitter05: holds in all 3 draws for 157 of 157 (1.000); in some draw 157; of 471 runs 471 hold, and in 0 of the others the output is silent
+      jitter10: holds in all 3 draws for 157 of 157 (1.000); in some draw 157; of 471 runs 471 hold, and in 0 of the others the output is silent
+      delays: holds for 157 of 157 (1.000); the output silent in 0, other neurons spike in 0
+      holds in every arm (plain, all draws of both jitters, delays): 157 of 157; that is 0.434 of the 362 outputs
+   margin10 (178 against 145): the relaxed programme has a solution for 189; a volley in whole neurons for 140 (0.387 of the outputs; 0.819 of the exact level's); plain run holds 140; neurons made to spike, quartiles [3.0, 5.0, 8.25]
+      jitter05: holds in all 3 draws for 140 of 140 (1.000); in some draw 140; of 420 runs 420 hold, and in 0 of the others the output is silent
+      jitter10: holds in all 3 draws for 140 of 140 (1.000); in some draw 140; of 420 runs 420 hold, and in 0 of the others the output is silent
+      delays: holds for 140 of 140 (1.000); the output silent in 0, other neurons spike in 0
+      holds in every arm (plain, all draws of both jitters, delays): 140 of 140; that is 0.387 of the 362 outputs
+
+The second simulator:
+testA: 40 volleys (20 of each of exact and margin10, by lot) one after another, 235 forced spikes in 60000 steps, nothing silenced; the project's simulator 10 s, 283 spikes; Brian2 204 s, 283 spikes; every spike of every neuron at the same step in both: yes; the output spikes in its window in Brian2 for 40 of 40

@@ -1,0 +1,7 @@
+M: 15 outputs that a pulse on half of a class or less can fire; the two cells ['SAD111_L', 'SAD112_c_L'] give [2.0, 1.0] spikes a stroke
+   ST1 the middle output needs 1.23 times the receptors: caution  (harder by a tenth 10, easier 3)
+   ST2 the named types, 1.79 times: pass  {'DNg29': 2.29, 'DNp01': 1.94, 'DNpe017': 1.23, 'DNp73': 1.89}
+   ST3 rank of touch among 5 other senses that are not bristles, by the named types: 1: pass  (the next [('claw_tpGRN', 1.0), ('aPhM1', 1.0), ('TPMN1', 1.0)]; other bristles [('BM_Taste', 1.1), ('BM_Vib', 1.02), ('BM_InOm', 1.01), ('BM_vOcci_vPoOr', 1.0)])
+   ST4 silencing the two cells takes 0.45 of the rise over 10 outputs; the two strongest others 0.02, random pairs at most 0.01: pass  (the whole family 0.71, as many strongest others 0.27)
+   not marked: the middle output at each lag {0: 1.0, 10: 1.17, 20: 1.17, 30: 1.36, 50: 1.0, 80: 1.0, 150: 1.0}
+M: by the rule 'one stroke raises the bar' PARTLY; 'the two cells carry part of it' STANDS

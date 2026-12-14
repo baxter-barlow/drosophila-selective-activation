@@ -1,0 +1,10 @@
+The marked test of marks-xa1.md, counts only (no cell type or output of the test half is named). Run once: python -I xa_test.py run testA 4
+testA: 362 outputs
+   actuators at most 0 synapses from the senses: the relaxed programme has a solution for 20; a volley in whole neurons for 16 (the sums right in whole numbers for 16); the run exact for 16 (0.044 of the outputs; 1.000 of the volleys); neurons made to spike, quartiles [5.5, 10.0, 12.25]
+      with the output sending too: no other neuron in 10, no other OUTPUT in 13 of the 16; the simple rules, alone by the whole-number sums: strongest first 4, most private first 13, either 13
+   actuators at most 1 synapses from the senses: the relaxed programme has a solution for 85; a volley in whole neurons for 61 (the sums right in whole numbers for 61); the run exact for 61 (0.169 of the outputs; 1.000 of the volleys); neurons made to spike, quartiles [3.0, 6.0, 8.0]
+      with the output sending too: no other neuron in 49, no other OUTPUT in 50 of the 61; the simple rules, alone by the whole-number sums: strongest first 16, most private first 36, either 38
+   actuators at most 2 synapses from the senses: the relaxed programme has a solution for 205; a volley in whole neurons for 171 (the sums right in whole numbers for 171); the run exact for 171 (0.472 of the outputs; 1.000 of the volleys); neurons made to spike, quartiles [2.5, 4.0, 7.5]
+      with the output sending too: no other neuron in 147, no other OUTPUT in 150 of the 171; the simple rules, alone by the whole-number sums: strongest first 34, most private first 70, either 80
+   exact at 0, 1 and 2 synapses: 16, 61, 171 of 362; the ratios 3.81 and 2.80
+   outputs with an exact run from actuators within 2 synapses and none from the sensory neurons: 155; not even a relaxed solution within 2 synapses: 157

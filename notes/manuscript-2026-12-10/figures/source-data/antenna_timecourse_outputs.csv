@@ -1,0 +1,393 @@
+arm,lag_ms,output,place,raised,factor
+intact,0,DNp33_L,0,1,1.165
+intact,0,DNg29_R,2,1,1.9882
+intact,0,DNp19_L,19,1,2.146
+intact,0,DNp18_L,26,1,1.0
+intact,0,DNg99_R,28,1,1.165
+intact,0,DNp12_L,37,1,1.2574
+intact,0,DNg29_L,39,1,1.8365
+intact,0,DNp18_R,61,1,1.0
+intact,0,DNp12_R,65,1,1.0794
+intact,0,DNp73_R,68,1,1.5812
+intact,0,DNpe017_R,79,1,1.3572
+intact,0,DNge016_R,80,0,1.0
+intact,0,DNp01_R,82,1,1.0
+intact,0,DNbe001_R,83,0,0.6324
+intact,0,DNbe001_L,86,0,0.1373
+intact,0,DNp33_R,87,0,1.0
+intact,0,DNg24_R,97,1,1.3572
+intact,0,DNp19_R,101,1,1.5812
+intact,0,DNp73_L,103,1,1.8421
+intact,10,DNp33_L,0,1,1.3572
+intact,10,DNg29_R,2,1,4.5915
+intact,10,DNp19_L,19,1,2.8951
+intact,10,DNp18_L,26,1,1.0
+intact,10,DNg99_R,28,1,1.165
+intact,10,DNp12_L,37,1,1.8421
+intact,10,DNg29_L,39,1,3.1248
+intact,10,DNp18_R,61,1,1.165
+intact,10,DNp12_R,65,1,1.3572
+intact,10,DNp73_R,68,1,1.8421
+intact,10,DNpe017_R,79,1,1.5812
+intact,10,DNge016_R,80,0,1.0
+intact,10,DNp01_R,82,1,1.5812
+intact,10,DNbe001_R,83,0,0.1179
+intact,10,DNbe001_L,86,0,0.1373
+intact,10,DNp33_R,87,0,1.165
+intact,10,DNg24_R,97,1,3.9293
+intact,10,DNp19_R,101,1,1.8421
+intact,10,DNp73_L,103,1,2.9126
+intact,20,DNp33_L,0,1,4.5776
+intact,20,DNg29_R,2,1,6.2316
+intact,20,DNp19_L,19,1,3.3728
+intact,20,DNp18_L,26,1,1.165
+intact,20,DNg99_R,28,1,1.8421
+intact,20,DNp12_L,37,1,2.3093
+intact,20,DNg29_L,39,1,3.1248
+intact,20,DNp18_R,61,1,1.8421
+intact,20,DNp12_R,65,1,1.8421
+intact,20,DNp73_R,68,1,1.8421
+intact,20,DNpe017_R,79,1,2.9126
+intact,20,DNge016_R,80,0,0.8584
+intact,20,DNp01_R,82,1,2.4851
+intact,20,DNbe001_R,83,0,0.1179
+intact,20,DNbe001_L,86,0,0.1373
+intact,20,DNp33_R,87,0,1.3572
+intact,20,DNg24_R,97,1,3.9293
+intact,20,DNp19_R,101,1,1.8421
+intact,20,DNp73_L,103,1,4.5776
+intact,30,DNp33_L,0,1,5.333
+intact,30,DNg29_R,2,1,5.349
+intact,30,DNp19_L,19,1,3.3728
+intact,30,DNp18_L,26,1,1.5812
+intact,30,DNg99_R,28,1,1.3572
+intact,30,DNp12_L,37,1,2.1395
+intact,30,DNg29_L,39,1,3.1248
+intact,30,DNp18_R,61,1,2.9126
+intact,30,DNp12_R,65,1,1.9882
+intact,30,DNp73_R,68,1,1.5812
+intact,30,DNpe017_R,79,1,4.5776
+intact,30,DNge016_R,80,0,1.0
+intact,30,DNp01_R,82,1,2.146
+intact,30,DNbe001_R,83,0,0.1179
+intact,30,DNbe001_L,86,0,0.4
+intact,30,DNp33_R,87,0,0.7368
+intact,30,DNg24_R,97,1,3.9293
+intact,30,DNp19_R,101,1,2.146
+intact,30,DNp73_L,103,1,3.9531
+intact,50,DNp33_L,0,1,1.165
+intact,50,DNg29_R,2,1,2.6985
+intact,50,DNp19_L,19,1,0.5429
+intact,50,DNp18_L,26,1,2.5001
+intact,50,DNg99_R,28,1,1.0
+intact,50,DNp12_L,37,1,1.8421
+intact,50,DNg29_L,39,1,3.1248
+intact,50,DNp18_R,61,1,2.5001
+intact,50,DNp12_R,65,1,1.7066
+intact,50,DNp73_R,68,1,1.0
+intact,50,DNpe017_R,79,1,1.5812
+intact,50,DNge016_R,80,0,1.0
+intact,50,DNp01_R,82,1,1.5812
+intact,50,DNbe001_R,83,0,3.9293
+intact,50,DNbe001_L,86,0,2.9126
+intact,50,DNp33_R,87,0,0.6324
+intact,50,DNg24_R,97,1,3.9293
+intact,50,DNp19_R,101,1,1.0
+intact,50,DNp73_L,103,1,1.0
+intact,80,DNp33_L,0,1,1.165
+intact,80,DNg29_R,2,1,1.5812
+intact,80,DNp19_L,19,1,0.6324
+intact,80,DNp18_L,26,1,1.0
+intact,80,DNg99_R,28,1,1.0
+intact,80,DNp12_L,37,1,1.2574
+intact,80,DNg29_L,39,1,1.4649
+intact,80,DNp18_R,61,1,1.165
+intact,80,DNp12_R,65,1,1.165
+intact,80,DNp73_R,68,1,1.0
+intact,80,DNpe017_R,79,1,1.0
+intact,80,DNge016_R,80,0,1.3572
+intact,80,DNp01_R,82,1,1.165
+intact,80,DNbe001_R,83,0,1.8421
+intact,80,DNbe001_L,86,0,1.3572
+intact,80,DNp33_R,87,0,1.0
+intact,80,DNg24_R,97,1,2.5001
+intact,80,DNp19_R,101,1,0.8584
+intact,80,DNp73_L,103,1,1.0
+intact,150,DNp33_L,0,1,1.0
+intact,150,DNg29_R,2,1,1.0
+intact,150,DNp19_L,19,1,1.0
+intact,150,DNp18_L,26,1,1.0
+intact,150,DNg99_R,28,1,1.165
+intact,150,DNp12_L,37,1,1.0794
+intact,150,DNg29_L,39,1,1.0
+intact,150,DNp18_R,61,1,1.0
+intact,150,DNp12_R,65,1,1.0
+intact,150,DNp73_R,68,1,1.0
+intact,150,DNpe017_R,79,1,1.0
+intact,150,DNge016_R,80,0,1.0
+intact,150,DNp01_R,82,1,1.0
+intact,150,DNbe001_R,83,0,1.0
+intact,150,DNbe001_L,86,0,1.0
+intact,150,DNp33_R,87,0,1.0
+intact,150,DNg24_R,97,1,1.0
+intact,150,DNp19_R,101,1,1.0
+intact,150,DNp73_L,103,1,1.0
+the two cells silenced,0,DNp33_L,0,1,1.165
+the two cells silenced,0,DNg29_R,2,1,1.5812
+the two cells silenced,0,DNp19_L,19,1,1.0
+the two cells silenced,0,DNp18_L,26,1,1.0
+the two cells silenced,0,DNg99_R,28,1,1.165
+the two cells silenced,0,DNp12_L,37,1,1.2574
+the two cells silenced,0,DNg29_L,39,1,1.7066
+the two cells silenced,0,DNp18_R,61,1,1.0
+the two cells silenced,0,DNp12_R,65,1,1.0
+the two cells silenced,0,DNp73_R,68,1,1.0
+the two cells silenced,0,DNpe017_R,79,1,1.165
+the two cells silenced,0,DNge016_R,80,0,0.8584
+the two cells silenced,0,DNp01_R,82,1,1.0
+the two cells silenced,0,DNbe001_R,83,0,0.466
+the two cells silenced,0,DNbe001_L,86,0,0.1373
+the two cells silenced,0,DNp33_R,87,0,1.0
+the two cells silenced,0,DNg24_R,97,1,1.0
+the two cells silenced,0,DNp19_R,101,1,1.165
+the two cells silenced,0,DNp73_L,103,1,1.8421
+the two cells silenced,10,DNp33_L,0,1,1.165
+the two cells silenced,10,DNg29_R,2,1,3.1437
+the two cells silenced,10,DNp19_L,19,1,2.146
+the two cells silenced,10,DNp18_L,26,1,1.0
+the two cells silenced,10,DNg99_R,28,1,1.0
+the two cells silenced,10,DNp12_L,37,1,1.7066
+the two cells silenced,10,DNg29_L,39,1,3.1248
+the two cells silenced,10,DNp18_R,61,1,1.165
+the two cells silenced,10,DNp12_R,65,1,1.3572
+the two cells silenced,10,DNp73_R,68,1,1.5812
+the two cells silenced,10,DNpe017_R,79,1,1.5812
+the two cells silenced,10,DNge016_R,80,0,1.0
+the two cells silenced,10,DNp01_R,82,1,1.165
+the two cells silenced,10,DNbe001_R,83,0,0.1179
+the two cells silenced,10,DNbe001_L,86,0,0.1373
+the two cells silenced,10,DNp33_R,87,0,1.0
+the two cells silenced,10,DNg24_R,97,1,3.3728
+the two cells silenced,10,DNp19_R,101,1,1.5812
+the two cells silenced,10,DNp73_L,103,1,2.9126
+the two cells silenced,20,DNp33_L,0,1,3.3932
+the two cells silenced,20,DNg29_R,2,1,4.2667
+the two cells silenced,20,DNp19_L,19,1,1.165
+the two cells silenced,20,DNp18_L,26,1,1.165
+the two cells silenced,20,DNg99_R,28,1,1.0
+the two cells silenced,20,DNp12_L,37,1,2.146
+the two cells silenced,20,DNg29_L,39,1,3.1248
+the two cells silenced,20,DNp18_R,61,1,1.5812
+the two cells silenced,20,DNp12_R,65,1,1.7066
+the two cells silenced,20,DNp73_R,68,1,1.5812
+the two cells silenced,20,DNpe017_R,79,1,2.9126
+the two cells silenced,20,DNge016_R,80,0,0.8584
+the two cells silenced,20,DNp01_R,82,1,2.4851
+the two cells silenced,20,DNbe001_R,83,0,0.1179
+the two cells silenced,20,DNbe001_L,86,0,0.1373
+the two cells silenced,20,DNp33_R,87,0,1.0
+the two cells silenced,20,DNg24_R,97,1,3.9293
+the two cells silenced,20,DNp19_R,101,1,1.5812
+the two cells silenced,20,DNp73_L,103,1,2.9126
+the two cells silenced,30,DNp33_L,0,1,3.3932
+the two cells silenced,30,DNg29_R,2,1,3.6624
+the two cells silenced,30,DNp19_L,19,1,1.8421
+the two cells silenced,30,DNp18_L,26,1,1.5812
+the two cells silenced,30,DNg99_R,28,1,1.165
+the two cells silenced,30,DNp12_L,37,1,2.1395
+the two cells silenced,30,DNg29_L,39,1,3.1248
+the two cells silenced,30,DNp18_R,61,1,2.9126
+the two cells silenced,30,DNp12_R,65,1,1.9882
+the two cells silenced,30,DNp73_R,68,1,1.0
+the two cells silenced,30,DNpe017_R,79,1,2.9126
+the two cells silenced,30,DNge016_R,80,0,1.0
+the two cells silenced,30,DNp01_R,82,1,2.146
+the two cells silenced,30,DNbe001_R,83,0,0.1179
+the two cells silenced,30,DNbe001_L,86,0,0.466
+the two cells silenced,30,DNp33_R,87,0,0.6324
+the two cells silenced,30,DNg24_R,97,1,3.9293
+the two cells silenced,30,DNp19_R,101,1,1.165
+the two cells silenced,30,DNp73_L,103,1,2.9126
+the two cells silenced,50,DNp33_L,0,1,1.165
+the two cells silenced,50,DNg29_R,2,1,2.146
+the two cells silenced,50,DNp19_L,19,1,0.5429
+the two cells silenced,50,DNp18_L,26,1,2.5001
+the two cells silenced,50,DNg99_R,28,1,1.0
+the two cells silenced,50,DNp12_L,37,1,1.8421
+the two cells silenced,50,DNg29_L,39,1,2.6904
+the two cells silenced,50,DNp18_R,61,1,1.5812
+the two cells silenced,50,DNp12_R,65,1,1.5812
+the two cells silenced,50,DNp73_R,68,1,1.0
+the two cells silenced,50,DNpe017_R,79,1,1.5812
+the two cells silenced,50,DNge016_R,80,0,1.0
+the two cells silenced,50,DNp01_R,82,1,1.5812
+the two cells silenced,50,DNbe001_R,83,0,3.3932
+the two cells silenced,50,DNbe001_L,86,0,2.146
+the two cells silenced,50,DNp33_R,87,0,0.6324
+the two cells silenced,50,DNg24_R,97,1,3.3728
+the two cells silenced,50,DNp19_R,101,1,1.0
+the two cells silenced,50,DNp73_L,103,1,1.0
+the two cells silenced,80,DNp33_L,0,1,1.165
+the two cells silenced,80,DNg29_R,2,1,1.3572
+the two cells silenced,80,DNp19_L,19,1,0.6324
+the two cells silenced,80,DNp18_L,26,1,1.0
+the two cells silenced,80,DNg99_R,28,1,1.0
+the two cells silenced,80,DNp12_L,37,1,1.165
+the two cells silenced,80,DNg29_L,39,1,1.3572
+the two cells silenced,80,DNp18_R,61,1,1.165
+the two cells silenced,80,DNp12_R,65,1,1.165
+the two cells silenced,80,DNp73_R,68,1,1.0
+the two cells silenced,80,DNpe017_R,79,1,1.0
+the two cells silenced,80,DNge016_R,80,0,1.0
+the two cells silenced,80,DNp01_R,82,1,1.165
+the two cells silenced,80,DNbe001_R,83,0,1.8421
+the two cells silenced,80,DNbe001_L,86,0,1.3572
+the two cells silenced,80,DNp33_R,87,0,1.0
+the two cells silenced,80,DNg24_R,97,1,1.165
+the two cells silenced,80,DNp19_R,101,1,0.8584
+the two cells silenced,80,DNp73_L,103,1,1.0
+the two cells silenced,150,DNp33_L,0,1,1.0
+the two cells silenced,150,DNg29_R,2,1,1.0
+the two cells silenced,150,DNp19_L,19,1,1.0
+the two cells silenced,150,DNp18_L,26,1,1.0
+the two cells silenced,150,DNg99_R,28,1,1.0
+the two cells silenced,150,DNp12_L,37,1,1.0794
+the two cells silenced,150,DNg29_L,39,1,1.0
+the two cells silenced,150,DNp18_R,61,1,1.0
+the two cells silenced,150,DNp12_R,65,1,1.0
+the two cells silenced,150,DNp73_R,68,1,1.0
+the two cells silenced,150,DNpe017_R,79,1,1.0
+the two cells silenced,150,DNge016_R,80,0,1.0
+the two cells silenced,150,DNp01_R,82,1,1.0
+the two cells silenced,150,DNbe001_R,83,0,1.0
+the two cells silenced,150,DNbe001_L,86,0,1.0
+the two cells silenced,150,DNp33_R,87,0,1.0
+the two cells silenced,150,DNg24_R,97,1,1.0
+the two cells silenced,150,DNp19_R,101,1,1.0
+the two cells silenced,150,DNp73_L,103,1,1.0
+the two strongest other inhibitors silenced,0,DNp33_L,0,1,1.165
+the two strongest other inhibitors silenced,0,DNg29_R,2,1,1.9882
+the two strongest other inhibitors silenced,0,DNp18_L,26,1,1.0
+the two strongest other inhibitors silenced,0,DNg99_R,28,1,1.165
+the two strongest other inhibitors silenced,0,DNp12_L,37,1,1.2574
+the two strongest other inhibitors silenced,0,DNg29_L,39,1,1.8365
+the two strongest other inhibitors silenced,0,DNp18_R,61,1,1.0
+the two strongest other inhibitors silenced,0,DNp12_R,65,1,1.0794
+the two strongest other inhibitors silenced,0,DNp73_R,68,1,1.5812
+the two strongest other inhibitors silenced,0,DNpe017_R,79,1,1.3572
+the two strongest other inhibitors silenced,0,DNge016_R,80,0,1.0
+the two strongest other inhibitors silenced,0,DNp01_R,82,1,1.0
+the two strongest other inhibitors silenced,0,DNbe001_R,83,0,0.6324
+the two strongest other inhibitors silenced,0,DNbe001_L,86,0,0.1373
+the two strongest other inhibitors silenced,0,DNp33_R,87,0,1.0
+the two strongest other inhibitors silenced,0,DNg24_R,97,1,1.3572
+the two strongest other inhibitors silenced,0,DNp19_R,101,1,1.5812
+the two strongest other inhibitors silenced,0,DNp73_L,103,1,1.8421
+the two strongest other inhibitors silenced,10,DNp33_L,0,1,1.3572
+the two strongest other inhibitors silenced,10,DNg29_R,2,1,4.5915
+the two strongest other inhibitors silenced,10,DNp18_L,26,1,1.0
+the two strongest other inhibitors silenced,10,DNg99_R,28,1,1.165
+the two strongest other inhibitors silenced,10,DNp12_L,37,1,1.7066
+the two strongest other inhibitors silenced,10,DNg29_L,39,1,3.1248
+the two strongest other inhibitors silenced,10,DNp18_R,61,1,1.165
+the two strongest other inhibitors silenced,10,DNp12_R,65,1,1.3572
+the two strongest other inhibitors silenced,10,DNp73_R,68,1,1.8421
+the two strongest other inhibitors silenced,10,DNpe017_R,79,1,1.5812
+the two strongest other inhibitors silenced,10,DNge016_R,80,0,1.0
+the two strongest other inhibitors silenced,10,DNp01_R,82,1,1.3572
+the two strongest other inhibitors silenced,10,DNbe001_R,83,0,0.1179
+the two strongest other inhibitors silenced,10,DNbe001_L,86,0,0.1373
+the two strongest other inhibitors silenced,10,DNp33_R,87,0,1.165
+the two strongest other inhibitors silenced,10,DNg24_R,97,1,2.9126
+the two strongest other inhibitors silenced,10,DNp19_R,101,1,1.8421
+the two strongest other inhibitors silenced,10,DNp73_L,103,1,2.9126
+the two strongest other inhibitors silenced,20,DNp33_L,0,1,4.5776
+the two strongest other inhibitors silenced,20,DNg29_R,2,1,6.2316
+the two strongest other inhibitors silenced,20,DNp18_L,26,1,1.165
+the two strongest other inhibitors silenced,20,DNg99_R,28,1,1.8421
+the two strongest other inhibitors silenced,20,DNp12_L,37,1,2.3093
+the two strongest other inhibitors silenced,20,DNg29_L,39,1,3.1248
+the two strongest other inhibitors silenced,20,DNp18_R,61,1,1.5812
+the two strongest other inhibitors silenced,20,DNp12_R,65,1,1.5812
+the two strongest other inhibitors silenced,20,DNp73_R,68,1,1.8421
+the two strongest other inhibitors silenced,20,DNpe017_R,79,1,2.9126
+the two strongest other inhibitors silenced,20,DNge016_R,80,0,0.8584
+the two strongest other inhibitors silenced,20,DNp01_R,82,1,2.4851
+the two strongest other inhibitors silenced,20,DNbe001_R,83,0,0.1179
+the two strongest other inhibitors silenced,20,DNbe001_L,86,0,0.1373
+the two strongest other inhibitors silenced,20,DNp33_R,87,0,0.7368
+the two strongest other inhibitors silenced,20,DNg24_R,97,1,3.3728
+the two strongest other inhibitors silenced,20,DNp19_R,101,1,1.8421
+the two strongest other inhibitors silenced,20,DNp73_L,103,1,4.5776
+the two strongest other inhibitors silenced,30,DNp33_L,0,1,5.333
+the two strongest other inhibitors silenced,30,DNg29_R,2,1,5.349
+the two strongest other inhibitors silenced,30,DNp18_L,26,1,1.5812
+the two strongest other inhibitors silenced,30,DNg99_R,28,1,1.3572
+the two strongest other inhibitors silenced,30,DNp12_L,37,1,2.1395
+the two strongest other inhibitors silenced,30,DNg29_L,39,1,3.1248
+the two strongest other inhibitors silenced,30,DNp18_R,61,1,2.9126
+the two strongest other inhibitors silenced,30,DNp12_R,65,1,1.7066
+the two strongest other inhibitors silenced,30,DNp73_R,68,1,1.5812
+the two strongest other inhibitors silenced,30,DNpe017_R,79,1,4.5776
+the two strongest other inhibitors silenced,30,DNge016_R,80,0,1.0
+the two strongest other inhibitors silenced,30,DNp01_R,82,1,2.146
+the two strongest other inhibitors silenced,30,DNbe001_R,83,0,0.1179
+the two strongest other inhibitors silenced,30,DNbe001_L,86,0,0.4
+the two strongest other inhibitors silenced,30,DNp33_R,87,0,0.7368
+the two strongest other inhibitors silenced,30,DNg24_R,97,1,2.9126
+the two strongest other inhibitors silenced,30,DNp19_R,101,1,2.9126
+the two strongest other inhibitors silenced,30,DNp73_L,103,1,4.5776
+the two strongest other inhibitors silenced,50,DNp33_L,0,1,1.165
+the two strongest other inhibitors silenced,50,DNg29_R,2,1,2.6985
+the two strongest other inhibitors silenced,50,DNp18_L,26,1,3.3728
+the two strongest other inhibitors silenced,50,DNg99_R,28,1,1.0
+the two strongest other inhibitors silenced,50,DNp12_L,37,1,1.8421
+the two strongest other inhibitors silenced,50,DNg29_L,39,1,3.1248
+the two strongest other inhibitors silenced,50,DNp18_R,61,1,1.5812
+the two strongest other inhibitors silenced,50,DNp12_R,65,1,1.5812
+the two strongest other inhibitors silenced,50,DNp73_R,68,1,1.0
+the two strongest other inhibitors silenced,50,DNpe017_R,79,1,1.5812
+the two strongest other inhibitors silenced,50,DNge016_R,80,0,1.0
+the two strongest other inhibitors silenced,50,DNp01_R,82,1,1.5812
+the two strongest other inhibitors silenced,50,DNbe001_R,83,0,3.9293
+the two strongest other inhibitors silenced,50,DNbe001_L,86,0,2.9126
+the two strongest other inhibitors silenced,50,DNp33_R,87,0,0.6324
+the two strongest other inhibitors silenced,50,DNg24_R,97,1,1.5812
+the two strongest other inhibitors silenced,50,DNp19_R,101,1,1.0
+the two strongest other inhibitors silenced,50,DNp73_L,103,1,1.0
+the two strongest other inhibitors silenced,80,DNp33_L,0,1,1.165
+the two strongest other inhibitors silenced,80,DNg29_R,2,1,1.3572
+the two strongest other inhibitors silenced,80,DNp18_L,26,1,1.0
+the two strongest other inhibitors silenced,80,DNg99_R,28,1,1.0
+the two strongest other inhibitors silenced,80,DNp12_L,37,1,1.165
+the two strongest other inhibitors silenced,80,DNg29_L,39,1,1.4649
+the two strongest other inhibitors silenced,80,DNp18_R,61,1,1.165
+the two strongest other inhibitors silenced,80,DNp12_R,65,1,1.0794
+the two strongest other inhibitors silenced,80,DNp73_R,68,1,1.0
+the two strongest other inhibitors silenced,80,DNpe017_R,79,1,1.0
+the two strongest other inhibitors silenced,80,DNge016_R,80,0,1.3572
+the two strongest other inhibitors silenced,80,DNp01_R,82,1,1.0
+the two strongest other inhibitors silenced,80,DNbe001_R,83,0,1.8421
+the two strongest other inhibitors silenced,80,DNbe001_L,86,0,1.3572
+the two strongest other inhibitors silenced,80,DNp33_R,87,0,1.0
+the two strongest other inhibitors silenced,80,DNg24_R,97,1,1.0
+the two strongest other inhibitors silenced,80,DNp19_R,101,1,1.0
+the two strongest other inhibitors silenced,80,DNp73_L,103,1,1.0
+the two strongest other inhibitors silenced,150,DNp33_L,0,1,1.0
+the two strongest other inhibitors silenced,150,DNg29_R,2,1,1.0
+the two strongest other inhibitors silenced,150,DNp18_L,26,1,1.0
+the two strongest other inhibitors silenced,150,DNg99_R,28,1,1.165
+the two strongest other inhibitors silenced,150,DNp12_L,37,1,1.0794
+the two strongest other inhibitors silenced,150,DNg29_L,39,1,1.0
+the two strongest other inhibitors silenced,150,DNp18_R,61,1,1.0
+the two strongest other inhibitors silenced,150,DNp12_R,65,1,1.0
+the two strongest other inhibitors silenced,150,DNp73_R,68,1,1.0
+the two strongest other inhibitors silenced,150,DNpe017_R,79,1,1.0
+the two strongest other inhibitors silenced,150,DNge016_R,80,0,1.0
+the two strongest other inhibitors silenced,150,DNp01_R,82,1,1.0
+the two strongest other inhibitors silenced,150,DNbe001_R,83,0,1.0
+the two strongest other inhibitors silenced,150,DNbe001_L,86,0,1.0
+the two strongest other inhibitors silenced,150,DNp33_R,87,0,1.0
+the two strongest other inhibitors silenced,150,DNg24_R,97,1,1.0
+the two strongest other inhibitors silenced,150,DNp19_R,101,1,1.0
+the two strongest other inhibitors silenced,150,DNp73_L,103,1,1.0

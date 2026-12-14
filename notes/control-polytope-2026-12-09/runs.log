@@ -1,0 +1,4 @@
+started 2026-12-09 19:44:32: python -I notes/control-polytope-2026-12-09/runs.py run 4
+started 19:44:32: 3090 runs
+done in 278 s at 19:49:11
+exit 0 at 19:49:11

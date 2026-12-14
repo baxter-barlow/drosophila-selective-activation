@@ -1,0 +1,9 @@
+# Versions with which the analyses were run (Python 3.13). The figures were drawn with matplotlib 3.10.8.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pyarrow==26.0.1
+mpmath==1.3.0
+Brian2==2.11.0
+matplotlib==3.10.8
+pytest==9.2.0

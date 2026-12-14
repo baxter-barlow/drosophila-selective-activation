@@ -1,0 +1,6 @@
+output,lead_at_rest,lead_with_two_cells,first_in_simulations_at_rest,first_in_simulations_with_two_cells,random_patterns_that_lead,best_random_lead
+DNp19_L,1.32,0.99,10 of 10,0 of 10,16,1.07
+DNp55_R,1.1,0.87,10 of 10,0 of 10,0,0.0
+DNg106_R,1.32,0.95,10 of 10,0 of 10,0,0.66
+DNg106_R,1.27,0.92,10 of 10,0 of 10,0,0.54
+DNpe017_L,1.13,0.95,10 of 10,0 of 10,0,0.68

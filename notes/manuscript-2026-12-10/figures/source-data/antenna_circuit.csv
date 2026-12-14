@@ -1,0 +1,20 @@
+source,target,synapses
+antennal bristles (excitatory),CB1231b left,161
+antennal bristles (excitatory),CB1231b right,126
+Johnston's organ (excitatory),CB1231b left,336
+Johnston's organ (excitatory),CB1231b right,287
+the two CB1231b neurons,DNp19_L,-22
+Johnston's organ (excitatory),DNp19_L,117
+all sensory neurons (excitatory),DNp19_L,122
+the two CB1231b neurons,DNp55_R,-22
+Johnston's organ (excitatory),DNp55_R,48
+all sensory neurons (excitatory),DNp55_R,48
+the two CB1231b neurons,DNg106_R (a),-38
+Johnston's organ (excitatory),DNg106_R (a),71
+all sensory neurons (excitatory),DNg106_R (a),73
+the two CB1231b neurons,DNg106_R (b),-34
+Johnston's organ (excitatory),DNg106_R (b),77
+all sensory neurons (excitatory),DNg106_R (b),86
+the two CB1231b neurons,DNpe017_L,-18
+Johnston's organ (excitatory),DNpe017_L,56
+all sensory neurons (excitatory),DNpe017_L,57

@@ -1,0 +1,14 @@
+started 2026-12-09 19:39:26: python -I notes/control-polytope-2026-12-09/designs.py 4
+sensory neurons 5791, 56 of them inhibiting; neurons they can fire directly: 1182, 114 of them outputs
+19:39:47 200 of 1182 targets
+19:40:11 400 of 1182 targets
+19:40:29 600 of 1182 targets
+19:40:51 800 of 1182 targets
+19:41:08 1000 of 1182 targets
+done in 120 s; the slowest target 8 s
+all neurons (1182): alone 667, first step 123, impossible 343, undecided 49
+outputs (114): alone 72, first step 5, impossible 36, undecided 1
+the target's own slack over 162 in those volleys: middle 31, least 0; 8 or more (a twentieth of the threshold) in 585
+the volleys that fire a neuron alone: margin in synapses on both sides, over every neuron, middle 26, least 0; with a margin of 16 or more (a tenth of the threshold) 469; spikes in a volley, middle 33, least 2, most 150; channels drawn on, middle 9, most 35
+the certificates: blockers named, middle 4, least 1, most 12; targets whose five challenge volleys all fire a blocker by the arithmetic: 343 of 343
+exit 0 at 19:41:28

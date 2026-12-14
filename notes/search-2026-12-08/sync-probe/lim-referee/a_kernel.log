@@ -1,0 +1,24 @@
+peak h* = 0.157488739800002 at q = 92; h[91], h[92], h[93] = 0.157474072338, 0.1574887398, 0.157487491607
+continuous-time peak: t* = 9.2419624 ms, h(t*) = 0.157490131237
+h on the grid strictly rises for q < 92: True; strictly falls after: True; h >= 0: True
+T = theta / (omega h*) = 161.627716920402   (note: 0.275 as a float is 0.2750000000000000222)
+Y(66) = 4.89675193805413  (best offset 29; lattice points nearest the peak: [29, 95, 161, 227])
+Y(67) = 4.82629104613879  (best offset 29; lattice points nearest the peak: [29, 96, 163, 230])
+Y(23) = 13.8339963150794  (best offset 11; lattice points nearest the peak: [11, 34, 57, 80])
+Y(22) = 14.4599374610798  (best offset 10; lattice points nearest the peak: [10, 32, 54, 76])
+Y(2) = 158.744153219433  (best offset 1; lattice points nearest the peak: [1, 3, 5, 7])
+Y(1) = 317.480369710715  (best offset 1; lattice points nearest the peak: [1, 2, 3, 4])
+   stored box for gap 66: 4.896751938053538; mine minus stored = 5.9054e-13 (relative 1.206e-13)
+   stored box for gap 23: 13.833996315077695; mine minus stored = 1.7026e-12 (relative 1.2307e-13)
+   stored box for gap 1: 317.4803697106754; mine minus stored = 3.9452e-11 (relative 1.2427e-13)
+   stored T 161.6277169204011; mine minus stored = 4.0906e-13; stored peak 0.15748873980000214; mine minus stored = -3.7847e-16
+gap >= 66: DP optimum over all trains in 1..12000 = 4.896751938054 peaks; lattice Y(66) = 4.896751938054; optimal train: 182 spikes, first [29, 95, 161], all gaps exactly 66: True; DP <= lattice: True
+gap >= 23: DP optimum over all trains in 1..12000 = 13.833996315079 peaks; lattice Y(23) = 13.833996315079; optimal train: 522 spikes, first [11, 34, 57], all gaps exactly 23: True; DP <= lattice: True
+gap >= 5: DP optimum over all trains in 1..12000 = 63.502500838326 peaks; lattice Y(5) = 63.502500838326; optimal train: 2400 spikes, first [2, 7, 12], all gaps exactly 5: True; DP <= lattice: True
+gap >= 2: DP optimum over all trains in 1..12000 = 158.744153219433 peaks; lattice Y(2) = 158.744153219433; optimal train: 6000 spikes, first [1, 3, 5], all gaps exactly 2: True; DP <= lattice: True
+gap >= 1: DP optimum over all trains in 1..12000 = 317.480369710715 peaks; lattice Y(1) = 317.480369710715; optimal train: 12000 spikes, first [1, 2, 3], all gaps exactly 1: True; DP <= lattice: True
+random trains with gaps >= 66: the largest activity seen 4.896752 <= Y(66) = 4.896752: True
+random trains with gaps >= 23: the largest activity seen 13.833996 <= Y(23) = 13.833996: False
+a 150-a-second train rounded to steps has gaps [66, 67]
+first passage after one unit arrives: h[1] = 0.004937935295; synapses needed to pass threshold one step after arrival: 5154.8965
+h[q]/h* at q = 1, 2, 3: ['0.0313542', '0.0619312', '0.0917471']; largest step of h/h* between neighbouring q on the rise: 0.0313542
